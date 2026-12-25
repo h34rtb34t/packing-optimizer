@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.2
+
+- In English, the usual truck sizes have English names.
+- Exported Excel files no longer carry the Windows user name of the person who made them. Files exported with earlier versions still do.
+
 ## 2.0.1
 
 - In English, the parts and crates that come with the program have English names, groups and notes. Names you typed stay as you typed them.

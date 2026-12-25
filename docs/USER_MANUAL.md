@@ -1,6 +1,6 @@
 # Packing Optimizer — User manual
 
-Version 2.0.1
+Version 2.0.2
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
 Sizes are always in **millimetres**, weights in **kilograms**. The **EN / IT** button at the top changes the language.
@@ -80,7 +80,7 @@ If the sheet changes in Excel after loading, a notice shows the differences: the
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.0.1.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.0.2.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 
