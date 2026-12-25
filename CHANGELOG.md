@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0
+
+- French, Spanish and Arabic, next to English and Italian. Choose the language from the list at the top. It changes the screens, the parts and crates that come with the program, the PDF and the Excel list.
+- Arabic is read from the right, on screen and in the PDF. The drawings stay as they are.
+- Load lists with titles in any of the five languages can be loaded.
+- At the first start, the program uses the language of Windows when it has it.
+- Long names no longer run under the arrow of a list.
+
 ## 2.0.3
 
 - Optional password for the settings. Set it in **Settings**, box **Settings password**. It also covers **Files and folders** on the start screen.

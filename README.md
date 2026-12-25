@@ -28,9 +28,16 @@
 | **Checks while you work** | Overlaps, support, weight, doors and balance are checked every time you move a piece. |
 | **Excel in, Excel out** | Reads a load list from Excel and writes a new one with the same columns and colours. |
 | **Printed loading plans** | PDF with views from above and from the side, the loading order and the position of every piece. |
+| **Five languages** | English, French, Spanish, Italian and Arabic, on screen, in PDF and in Excel. The manual is in English and Italian. |
 | **Your company** | Your logo, texts and colour on screen, in PDF and in Excel. |
 | **Library included** | 40 crates and pallets, and more than 1,500 parts: pumps, burners, fans, motors, valves and others. |
 | **Vendor catalogues** | Adds new parts from Excel or CSV price lists, tables in PDF catalogues and folders of STEP models. |
+
+### In five languages
+
+Choose the language from the list at the top. Arabic is read from the right; the drawings stay as they are.
+
+<img src="images/languages.png" alt="The list of pieces in French and the crate check in Arabic" width="100%">
 
 ## Install
 
