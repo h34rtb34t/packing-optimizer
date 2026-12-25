@@ -1,0 +1,17 @@
+PACKING OPTIMIZER - LICENCE
+
+Copyright (c) 2026 AZ87. All rights reserved.
+
+1. You may install and use this program free of charge, for private and business
+   use, on any number of computers.
+2. You may pass on the installer unchanged and free of charge.
+3. You may not sell the program or publish a changed version of it as your own.
+4. Third-party components keep their own licences, listed in
+   THIRD_PARTY_NOTICES.txt and in the "licenses" folder. Nothing in this text
+   limits the rights those licences give you.
+
+THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. Its results are a help for planning. They do not replace the judgement
+of the person responsible for packing, loading, lashing and lifting. To the
+extent the law allows, the author is not liable for any damage that arises from
+the use of the program or of the data in its library.

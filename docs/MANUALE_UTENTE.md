@@ -1,0 +1,183 @@
+# Packing Optimizer — Manuale utente
+
+Versione 2.0.0
+
+Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
+Misure sempre in **millimetri**, pesi in **chilogrammi**.
+
+## Modo semplice (magazzino)
+
+Il programma si apre in modo semplice. Quattro passi:
+
+1. **Colli**: con + e − si sceglie quanti pezzi spedire.
+2. **Cassa**: **Best Fit** (la sceglie il programma), **Dalla libreria** o **Su misura**.
+3. **Controlla**: si trascinano i pezzi nella vista dall'alto, di lato o in 3D. Sotto: Gira, Corica, Capovolgi, Blocca, Togli. **Sistema tu** rimette tutto in ordine.
+4. **Stampa**: piano di carico in PDF.
+
+La spedizione si salva da sola passando al passo 3. **AVANZATE** apre il programma completo, **SEMPLICE** torna indietro.
+
+## La mia azienda
+
+Si apre da sola al primo avvio; poi dal pulsante **La mia azienda** nella pagina iniziale. Scrivi nome, contatti, testo in alto, testo in fondo, valuta e colore, e scegli il logo. A destra vedi come verrà la pagina stampata.
+
+Questi dati compaiono sullo schermo, nei PDF e negli Excel. Tutto è facoltativo: senza dati le pagine restano neutre. **Salva file azienda…** e **Apri file azienda…** portano gli stessi dati su un altro PC.
+
+## Aggiungi dal fornitore
+
+Porta in libreria molti oggetti insieme, dai file ufficiali scaricati dal sito del fornitore. Si apre dalla pagina iniziale o dalla Libreria Oggetti.
+
+1. Scrivi il **nome del fornitore**. Puoi aggiungere un testo davanti ai codici e una categoria.
+2. Scegli il file:
+   - **Excel o CSV**: controlla sopra ogni colonna che cosa contiene, poi unità e segno dei decimali. La volta dopo è già pronto.
+   - **Catalogo PDF**: cerca la pagina, trascina il mouse attorno alla tabella con le sue intestazioni, premi **Leggi tabella**. Se la tabella continua nello stesso punto scrivi le pagine, per esempio 12-15. Le pagine scannerizzate non si leggono.
+   - **Cartella di file STEP**: misure e forma arrivano dai modelli, il peso lo scrivi tu.
+3. **Controlla le righe**. Nuove e cambiate sono già spuntate. **Da controllare** vuol dire che una cifra sembra sbagliata: guardala prima di spuntarla. **Da completare** vuol dire che manca qualcosa: scrivilo nella riga.
+4. **Salva le righe spuntate**. Prima viene fatto un backup.
+
+Un oggetto già in libreria mantiene le sue regole (appoggio, rotazione); cambiano nome, misure, peso e note.
+
+**Pacchetti di libreria**: una categoria in un solo file `.popack`, da aprire su un altro PC.
+
+## Prezzi delle casse
+
+**Prezzi casse** (pagina iniziale o passo Cassa): scrivi il prezzo di ogni cassa o pallet, senza IVA, nella valuta della pagina **La mia azienda**, e premi Invio. È già salvato, con la data. **Storico** mostra i prezzi precedenti. Un campo vuoto vuol dire "senza prezzo".
+
+Se cambia il mercato scrivi la **Variazione %** (5 aumenta, -3 ribassa), premi **Calcola su tutte** o **Calcola sulle spuntate**, controlla i prezzi nuovi e poi **Salva nuovi prezzi**.
+
+**Best Fit** prende la cassa più economica fra quelle che contengono tutto, ma solo se hanno tutte il prezzo. Se ne manca qualcuno prende la più piccola e dice quali prezzi mancano. Le casse si confrontano con le casse e i pallet con i pallet.
+
+I prezzi restano nel programma: non compaiono nei PDF e nei file Excel.
+
+## Spedizioni con camion ed Excel
+
+**Partire dalla lista di carico**
+
+1. **Carica da Excel**. La prima volta scegli il file; poi il programma lo ricorda. Il file viene solo letto, anche se è aperto in Excel.
+2. Scegli il foglio (il primo è il più recente). Vedi i camion per colore, i colli, il pianale necessario e cosa manca.
+3. **Carica questo foglio**.
+
+**Partire da zero**: **Nuova spedizione camion**, poi **+ Camion** e **+ Collo**.
+
+**1 Colli e camion**: controlla la misura di ogni camion. Quella proposta è una misura usuale: **va confermata con il trasportatore**. Se il pianale non basta la riga diventa rossa.
+
+Per un camion diverso scegli **Personalizzata…** in fondo all'elenco delle misure, scrivi i numeri, dai un nome e premi **Salva misura**: resta nell'elenco per le prossime spedizioni. **Togli misura dall'elenco** la elimina; i camion che la usano tengono i loro numeri.
+
+**2 Controlla**: una scheda per camion, cabina a sinistra e porte a destra. La sagoma del camion (o del container sul suo telaio) attorno al carico serve solo a orientarsi: è generica e non entra nei controlli. Trascina i colli, oppure **Sistema tu**. Con un collo selezionato:
+
+- **Regge altri colli**: solo così il programma può metterne altri sopra. All'inizio nessun collo ne regge altri.
+- **Camion**: sposta il collo su un altro camion.
+- **Togli**: lo lascia a terra.
+
+Gli avvisi arancioni riguardano porte, equilibrio e pesi mancanti. Se mancano pesi, peso totale ed equilibrio non sono sicuri.
+
+**3 Stampa ed Excel**: un PDF per camion, e **Esporta Excel** scrive una lista nuova con le stesse colonne, colori e formule. Non sovrascrive mai un file.
+
+Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le differenze: **Aggiorna** le prende e lascia i colli dove sono.
+
+**File e cartelle** (pagina iniziale): lista di carico, cartella di uscita, seconda copia dei backup (rete o USB), cartella degli aggiornamenti.
+
+**Salva file** / **Apri da file…**: porta una spedizione su un altro PC. **Crea segnalazione problema** prepara un file zip da allegare a una e-mail; contiene anche la spedizione aperta.
+
+## 1. Installazione
+
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.0.0.exe`. Non servono i diritti di amministratore.
+2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
+3. Segui le domande e apri il programma dal menu Start.
+
+Disinstallando il programma i tuoi dati **restano** in `%LOCALAPPDATA%\PackingOptimizer`.
+
+## 2. Il giro normale
+
+1. **Libreria Casse** → Nuovo → scrivi misure interne, tara e portata → **Salva**.
+2. **Libreria Oggetti** → Nuovo → misure, peso, vincoli → **Salva**.
+3. **Nuova Spedizione** → scegli la cassa, aggiungi i colli (**Aggiungi**) → **Salva**.
+4. Premi **Ottimizza**, scegli una soluzione, controlla con **Apri in 3D**.
+5. Premi **Esporta PDF** e stampa il piano di carico.
+
+## 3. Libreria Casse
+
+- **Interno** è lo spazio utile. Le misure esterne si calcolano dagli spessori.
+- **Gioco** è lo spazio da lasciare libero lungo ogni parete.
+- Portata e peso lordo massimo non vengono mai superati dal calcolo.
+
+## 4. Libreria Oggetti
+
+- **Orientamento**: se il pezzo deve stare in piedi, lascia "Mantieni in piedi".
+- **Appoggio**: quanta base deve essere sostenuta. "Solo sul fondo" non lo mette mai sopra altri colli.
+- **Carico massimo sopra**: vuoto significa nessun limite.
+- **Duplica** crea una copia da modificare. **Allega foto...** collega una foto di riferimento.
+- La voce **DA RIVEDERE** indica un oggetto non ancora approvato: non entra nel calcolo.
+
+## 5. Costruttore 3D
+
+Per pezzi fatti di più parti: **Aggiungi forma**, scrivi misure e posizione, ruota di 90° o **Allinea** rispetto a
+un'altra forma, poi **Salva**. L'oggetto finisce nella Libreria Oggetti, dove puoi completare i vincoli.
+
+## 6. Importa da CAD
+
+Nel Costruttore 3D premi **Importa da CAD**. Formati: STEP (`.stp`, `.step`), STL, OBJ.
+
+1. Scegli il file. Con STL e OBJ scegli anche l'unità.
+2. Controlla l'ingombro. Se il pezzo è coricato scegli **Y in alto**.
+3. Scrivi nome e peso, poi **Salva in libreria**.
+
+I file Inventor vanno prima esportati in STEP: vedi [Esportare da Inventor](CAD_EXPORT.md).
+
+## 7. Foto → 3D
+
+1. Fotografa il pezzo di fronte, di lato o dall'alto su uno sfondo uniforme.
+2. Scrivi **una misura nota** e premi **Analizza**.
+3. Controlla ogni misura. L'etichetta dice da dove viene:
+   **Misurata**, **Inserita** (scritta da te), **Stimata** (approssimativa), **Sconosciuta** (la devi scrivere).
+4. Spunta "Ho controllato le misure" e premi **Approva e salva**, oppure **Salva da rivedere**.
+
+Le misure ricavate da foto sono stime: misura il pezzo prima di chiudere una cassa stretta.
+
+## 8. Ottimizzazione
+
+Il programma prova molte disposizioni e mostra le migliori. **Non è garantito l'ottimo.**
+"Parziale" significa che qualche collo resta fuori: il motivo è scritto sotto.
+**Annulla calcolo** ferma la ricerca.
+
+Nella vista 3D: trascina per ruotare, rotella per lo zoom, clic per scegliere un collo, **Isola** per vedere solo quello.
+
+## 9. Piano di carico PDF
+
+Contiene dati della cassa, lista materiali, peso e baricentro, sequenza di carico numerata e viste.
+In fondo a ogni pagina ci sono i dati aziendali, il logo e il numero di pagina, come nella lista Excel esportata.
+Carica nell'ordine dei numeri. Se il file è già aperto, chiudilo prima di salvarlo di nuovo.
+
+## 10. Progetti
+
+**Progetti** mostra le spedizioni salvate: cercale, riaprile, duplicale e ricalcola.
+
+## 11. Impostazioni e copie di sicurezza
+
+In **Impostazioni** regoli le tolleranze e crei un backup. I backup sono in
+`%LOCALAPPDATA%\PackingOptimizer\backups`.
+
+### Tema chiaro e scuro
+
+Il pulsante **Tema scuro** / **Tema chiaro**, in alto a destra, cambia i colori subito. La scelta resta salvata.
+
+### Aggiornamenti
+
+All'avvio il programma guarda se c'è una versione nuova e lo dice; non installa niente da solo. Si può togliere la spunta nelle **Impostazioni**.
+
+1. In **Impostazioni**, riquadro **Aggiornamenti**, premi **Cerca aggiornamenti**. Se c'è una versione nuova, il programma chiede conferma.
+2. Confermando, fa una copia di sicurezza, scarica l'installazione, ne controlla la firma, si chiude, si aggiorna e si riapre.
+3. Se ci sono solo oggetti nuovi per la libreria, li mostra da controllare: non serve reinstallare.
+
+I dati salvati non vengono toccati. Un file senza la firma di chi pubblica il programma viene rifiutato.
+
+## 12. Cosa il programma NON fa
+
+Non verifica la resistenza della cassa, il fissaggio del carico, gli urti del trasporto né i mezzi di sollevamento.
+La responsabilità del carico resta dell'operatore.
+
+## 13. Se qualcosa non va
+
+- La vista 3D non parte: aggiorna il driver della scheda video. Il resto del programma funziona.
+- Un collo non viene caricato: leggi il motivo nella finestra di ottimizzazione.
+- Errore inatteso: chiudi, riapri e invia al responsabile i file in
+  `%LOCALAPPDATA%\PackingOptimizer\logs`.
