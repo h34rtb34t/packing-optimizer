@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1
+
+- In English, the parts and crates that come with the program have English names, groups and notes. Names you typed stay as you typed them.
+- In English, the exported load list has English column titles. Lists with English or Italian titles can be loaded.
+
 ## 2.0.0
 
 First public version.

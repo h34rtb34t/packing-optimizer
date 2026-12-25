@@ -25,7 +25,7 @@ Manual: [English](docs/USER_MANUAL.md) · [Italiano](docs/MANUALE_UTENTE.md)
 You can compare the file with the `.sha256` file next to it:
 
 ```powershell
-Get-FileHash .\PackingOptimizer_Setup_v2.0.0.exe
+Get-FileHash .\PackingOptimizer_Setup_v2.0.1.exe
 ```
 
 ## Updates

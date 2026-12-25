@@ -1,6 +1,6 @@
 # Packing Optimizer — Manuale utente
 
-Versione 2.0.0
+Versione 2.0.1
 
 Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
 Misure sempre in **millimetri**, pesi in **chilogrammi**.
@@ -70,7 +70,7 @@ Per un camion diverso scegli **Personalizzata…** in fondo all'elenco delle mis
 
 Gli avvisi arancioni riguardano porte, equilibrio e pesi mancanti. Se mancano pesi, peso totale ed equilibrio non sono sicuri.
 
-**3 Stampa ed Excel**: un PDF per camion, e **Esporta Excel** scrive una lista nuova con le stesse colonne, colori e formule. Non sovrascrive mai un file.
+**3 Stampa ed Excel**: un PDF per camion, e **Esporta Excel** scrive una lista nuova con le stesse colonne, colori e formule. Non sovrascrive mai un file. I titoli delle colonne sono nella lingua del programma; si caricano liste con titoli in italiano o in inglese.
 
 Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le differenze: **Aggiorna** le prende e lascia i colli dove sono.
 
@@ -80,7 +80,7 @@ Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le diffe
 
 ## 1. Installazione
 
-1. Fai doppio clic su `PackingOptimizer_Setup_v2.0.0.exe`. Non servono i diritti di amministratore.
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.0.1.exe`. Non servono i diritti di amministratore.
 2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
 3. Segui le domande e apri il programma dal menu Start.
 

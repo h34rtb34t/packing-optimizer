@@ -1,6 +1,6 @@
 # Packing Optimizer — User manual
 
-Version 2.0.0
+Version 2.0.1
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
 Sizes are always in **millimetres**, weights in **kilograms**. The **EN / IT** button at the top changes the language.
@@ -70,7 +70,7 @@ For a different truck choose **Custom…** at the end of the list of sizes, type
 
 Orange notices are about doors, balance and missing weights. If weights are missing, total weight and balance are not certain.
 
-**3 Print and Excel**: one PDF per truck, and **Export Excel** writes a new list with the same columns, colours and formulas. It never overwrites a file. The headings of the list stay in Italian, because the program looks for them when it reads the list again.
+**3 Print and Excel**: one PDF per truck, and **Export Excel** writes a new list with the same columns, colours and formulas. It never overwrites a file. The headings are in the language of the program; lists with Italian or English headings can be loaded.
 
 If the sheet changes in Excel after loading, a notice shows the differences: the update takes them and leaves the packages where they are.
 
@@ -80,7 +80,7 @@ If the sheet changes in Excel after loading, a notice shows the differences: the
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.0.0.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.0.1.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 
