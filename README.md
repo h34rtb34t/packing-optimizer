@@ -21,7 +21,7 @@
 
 ## What it does
 
-| | |
+| You need | The program |
 |---|---|
 | **Crates and pallets** | Finds the smallest crate that holds everything, or the cheapest one once you have entered your prices. |
 | **Trucks and containers** | Arranges the packages of a whole shipment, truck by truck, and shows weight, balance and free floor. |
@@ -100,7 +100,7 @@ One loading plan for each vehicle, with the packages in the order in which they 
 
 <p align="center"><img src="images/truck-plan.png" alt="Printed truck loading plan" width="70%"></p>
 
-> [!IMPORTANT]
+> [!NOTE]
 > The truck sizes offered by the program are usual ones. Confirm the real sizes with the carrier.
 
 ## Make it yours
