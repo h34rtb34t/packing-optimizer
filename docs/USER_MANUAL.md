@@ -1,6 +1,6 @@
 # Packing Optimizer — User manual
 
-Version 2.1.0
+Version 2.2.0
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
 Sizes are always in **millimetres**, weights in **kilograms**. The list at the top changes the language: Italian, English, French, Spanish or Arabic. Arabic is read from the right; the drawings stay as they are. Names you typed yourself are not translated.
@@ -21,6 +21,8 @@ The shipment saves itself when you go to step 3. **ADVANCED** opens the full pro
 It opens by itself at the first start; later from the **My company** button on the start page. Type name, contacts, text at the top, text at the bottom, currency and colour, and choose the logo. On the right you see how the printed page will look.
 
 These data appear on screen, in the PDF and in the Excel files. Everything is optional: without them the pages stay neutral. **Save company file…** and **Open company file…** carry the same data to another PC.
+
+The box **Packing list** holds what only the packing lists use: a letterhead picture and a footer picture as wide as the page (PNG or JPG), the place written before the date, and the shipper. Without the pictures the packing list prints name, contacts and the line at the bottom.
 
 ## Add from vendor
 
@@ -72,6 +74,22 @@ Orange notices are about doors, balance and missing weights. If weights are miss
 
 **3 Print and Excel**: one PDF per truck, and **Export Excel** writes a new list with the same columns, colours and formulas. It never overwrites a file. The headings are in the language of the program; lists with headings in any of these languages can be loaded.
 
+**Packing lists**: **Create packing lists (PDF and Excel)** writes one packing list for each truck that carries packages: "PACKING LIST 1" for the first truck, "2" for the second, and so on. Each one is a PDF and an Excel file with the same content, and the PDF opens by itself.
+
+1. Press **Packing list data…** and type what the office adds: consignee, final destination, customs code, country of origin, documentary credit, Incoterms, carrier, invoice, delivery details for each truck, and the rows of orders, invoices or delivery notes. An empty field prints "N/A". **Save and close** keeps the data with the shipment.
+2. Choose the **Page**: landscape or portrait. The **Text (pt)** starts at 12 in landscape and 15 in portrait; change it from 8 to 18 when a list must be larger or smaller.
+3. Press **Create packing lists (PDF and Excel)**.
+
+What the list takes from the packages:
+
+- Number, kind, sizes in centimetres and weights. A package without a number becomes "U1", "U2"…; without a kind it is "Unpacked" and its first line is its description.
+- The lines of a package are numbered 21.1, 21.2…; a line typed one column to the right in Excel is inside the line above it (21.1.1).
+- Tags in brackets at the end of a line, such as "(HV-201, HV-202)", go in the column **Tag no.**
+- A missing net or gross weight or size prints "n/d", with a note under the table. The totals add up what is there; a missing tare counts as 0.
+- With a customs code the table of orders and invoices is printed; without it, or with **Domestic shipment**, the table of delivery notes.
+
+The words of the packing list follow the language of the program in English, Italian, French and Spanish. With Arabic the packing list is in English. The descriptions stay as they are in the load list.
+
 If the sheet changes in Excel after loading, a notice shows the differences: the update takes them and leaves the packages where they are.
 
 **Files and folders** (start page): load list, output folder, second copy of the backups (network or USB), update folder.
@@ -80,7 +98,7 @@ If the sheet changes in Excel after loading, a notice shows the differences: the
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.1.0.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.2.0.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.0
+
+- Packing lists. In **3 Print and Excel**, **Create packing lists (PDF and Excel)** writes one packing list for each truck: "PACKING LIST 1", "2"… Each one is a PDF and an Excel file with the same content.
+- **Packing list data…** holds what the office adds: consignee, final destination, customs code, country of origin, documentary credit, Incoterms, carrier, invoice, delivery details, and the rows of orders, invoices or delivery notes. The data stay with the shipment.
+- Page in landscape or portrait, text size from 8 to 18 points.
+- **My company** has a new box **Packing list**: letterhead and footer pictures as wide as the page, the place written before the date, and the shipper.
+- The packing list is printed in English, Italian, French or Spanish. With Arabic it is in English.
+- In a load list, a line typed one column to the right is kept there when the list is exported again.
+
 ## 2.1.0
 
 - French, Spanish and Arabic, next to English and Italian. Choose the language from the list at the top. It changes the screens, the parts and crates that come with the program, the PDF and the Excel list.

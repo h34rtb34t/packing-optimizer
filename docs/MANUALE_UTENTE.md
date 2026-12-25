@@ -1,6 +1,6 @@
 # Packing Optimizer — Manuale utente
 
-Versione 2.1.0
+Versione 2.2.0
 
 Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
 Misure sempre in **millimetri**, pesi in **chilogrammi**. L'elenco in alto cambia la lingua: italiano, inglese, francese, spagnolo o arabo. L'arabo si legge da destra; i disegni restano come sono. I nomi scritti da te non vengono tradotti.
@@ -21,6 +21,8 @@ La spedizione si salva da sola passando al passo 3. **AVANZATE** apre il program
 Si apre da sola al primo avvio; poi dal pulsante **La mia azienda** nella pagina iniziale. Scrivi nome, contatti, testo in alto, testo in fondo, valuta e colore, e scegli il logo. A destra vedi come verrà la pagina stampata.
 
 Questi dati compaiono sullo schermo, nei PDF e negli Excel. Tutto è facoltativo: senza dati le pagine restano neutre. **Salva file azienda…** e **Apri file azienda…** portano gli stessi dati su un altro PC.
+
+Il riquadro **Packing list** contiene ciò che serve solo ai packing list: un'immagine di intestazione e una di piè di pagina larghe quanto la pagina (PNG o JPG), il luogo scritto davanti alla data e il mittente. Senza le immagini il packing list stampa nome, contatti e il testo in fondo.
 
 ## Aggiungi dal fornitore
 
@@ -72,6 +74,22 @@ Gli avvisi arancioni riguardano porte, equilibrio e pesi mancanti. Se mancano pe
 
 **3 Stampa ed Excel**: un PDF per camion, e **Esporta Excel** scrive una lista nuova con le stesse colonne, colori e formule. Non sovrascrive mai un file. I titoli delle colonne sono nella lingua del programma; si caricano liste con titoli in una qualsiasi di queste lingue.
 
+**Packing list**: **Crea packing list (PDF ed Excel)** scrive un packing list per ogni camion che porta colli: "PACKING LIST 1" per il primo camion, "2" per il secondo, e così via. Ognuno è un PDF e un file Excel con lo stesso contenuto, e il PDF si apre da solo.
+
+1. Premi **Dati del packing list…** e scrivi ciò che aggiunge l'ufficio: destinatario, destinazione finale, codice doganale, paese di origine, credito documentario, resa (Incoterms), trasportatore, fattura, dettagli di consegna per ogni camion, e le righe di ordini, fatture o DDT. Un campo vuoto è stampato "N/A". **Salva e chiudi** tiene i dati con la spedizione.
+2. Scegli la **Pagina**: orizzontale o verticale. Il **Testo (pt)** parte da 12 in orizzontale e da 15 in verticale; cambialo da 8 a 18 quando una lista deve essere più grande o più piccola.
+3. Premi **Crea packing list (PDF ed Excel)**.
+
+Che cosa la lista prende dai colli:
+
+- Numero, tipo, misure in centimetri e pesi. Un collo senza numero diventa "U1", "U2"…; senza tipo è "Sfuso" e la sua prima riga è la sua descrizione.
+- Le righe di un collo sono numerate 21.1, 21.2…; una riga scritta in Excel una colonna più a destra sta dentro la riga sopra (21.1.1).
+- I tag tra parentesi in fondo a una riga, come "(HV-201, HV-202)", vanno nella colonna **Tag n.**
+- Un peso netto o lordo o una misura mancante è stampato "n/d", con una nota sotto la tabella. I totali sommano ciò che c'è; una tara mancante vale 0.
+- Con il codice doganale si stampa la tabella di ordini e fatture; senza, o con **Spedizione nazionale**, la tabella dei DDT.
+
+Le parole del packing list seguono la lingua del programma in italiano, inglese, francese e spagnolo. Con l'arabo il packing list è in inglese. Le descrizioni restano come sono nella lista di carico.
+
 Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le differenze: **Aggiorna** le prende e lascia i colli dove sono.
 
 **File e cartelle** (pagina iniziale): lista di carico, cartella di uscita, seconda copia dei backup (rete o USB), cartella degli aggiornamenti.
@@ -80,7 +98,7 @@ Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le diffe
 
 ## 1. Installazione
 
-1. Fai doppio clic su `PackingOptimizer_Setup_v2.1.0.exe`. Non servono i diritti di amministratore.
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.2.0.exe`. Non servono i diritti di amministratore.
 2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
 3. Segui le domande e apri il programma dal menu Start.
 

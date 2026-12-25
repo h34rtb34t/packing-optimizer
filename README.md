@@ -12,6 +12,7 @@
   <a href="#install">Install</a> ·
   <a href="#pack-a-crate-in-four-steps">Pack a crate</a> ·
   <a href="#load-a-truck-from-an-excel-list">Load a truck</a> ·
+  <a href="#5-create-the-packing-lists">Packing lists</a> ·
   <a href="#try-it-with-the-sample-files">Sample files</a> ·
   <a href="docs/USER_MANUAL.md">Manual</a> ·
   <a href="docs/MANUALE_UTENTE.md">Manuale in italiano</a>
@@ -27,6 +28,7 @@
 | **Trucks and containers** | Arranges the packages of a whole shipment, truck by truck, and shows weight, balance and free floor. |
 | **Checks while you work** | Overlaps, support, weight, doors and balance are checked every time you move a piece. |
 | **Excel in, Excel out** | Reads a load list from Excel and writes a new one with the same columns and colours. |
+| **Packing lists** | One packing list for each truck, as PDF and as Excel, with consignee, customs code, Incoterms, orders and invoices. |
 | **Printed loading plans** | PDF with views from above and from the side, the loading order and the position of every piece. |
 | **Five languages** | English, French, Spanish, Italian and Arabic, on screen, in PDF and in Excel. The manual is in English and Italian. |
 | **Your company** | Your logo, texts and colour on screen, in PDF and in Excel. |
@@ -110,9 +112,31 @@ One loading plan for each vehicle, with the packages in the order in which they 
 > [!NOTE]
 > The truck sizes offered by the program are usual ones. Confirm the real sizes with the carrier.
 
+### 5. Create the packing lists
+
+One packing list for each truck: "PACKING LIST 1" for the first, "2" for the second. Each one is a PDF and an Excel file with the same content.
+
+1. Press **Packing list data…** and type what the office adds: consignee, final destination, customs code, country of origin, Incoterms, carrier, invoice, delivery details, and the rows of orders and invoices. An empty field prints "N/A". The data stay with the shipment.
+
+<img src="images/packing-list-data.png" alt="Form with the data of the packing lists: consignee, final destination, customs code, Incoterms, carrier, invoice and delivery details" width="100%">
+
+2. Choose the **Page**, landscape or portrait, and the **Text (pt)** size.
+3. Press **Create packing lists (PDF and Excel)**.
+
+<img src="images/packing-list-print.png" alt="Step 3 with the buttons for loading plans, Excel and packing lists" width="100%">
+
+The list takes number, kind, sizes, weights and contents from the packages:
+
+<img src="images/packing-list.png" alt="Two pages of a packing list: letterhead, consignee and shipper, table of orders, table of packages with sizes and weights, totals" width="100%">
+
+- The lines of a package are numbered 2.1, 2.2… A line typed one column to the right in Excel is inside the line above it (2.1.1).
+- Tags in brackets at the end of a line, such as "(HV-201, HV-202)", go in the column **Tag no.**
+- A missing weight or size prints "n/d", with a note under the table.
+- The packing list is in English, Italian, French or Spanish, as the program is. With Arabic it is in English.
+
 ## Make it yours
 
-**My company**: choose your logo, texts and colour. The preview shows the printed page.
+**My company**: choose your logo, texts and colour. The preview shows the printed page. The box **Packing list** takes a letterhead and a footer picture as wide as the page, the place written before the date, and the shipper.
 
 <img src="images/company.png" alt="Company page with logo, texts, colour and a preview of the printed page" width="100%">
 
@@ -134,6 +158,8 @@ Every name and figure in these files is invented.
 | [sample-price-list.csv](examples/sample-price-list.csv) | On the start page press **Add from vendor**, then the Excel or CSV choice. |
 | [sample-crate-loading-plan.pdf](examples/sample-crate-loading-plan.pdf) | See what the program prints for a crate. |
 | [sample-truck-loading-plan.pdf](examples/sample-truck-loading-plan.pdf) | See what the program prints for a truck. |
+| [sample-packing-list.pdf](examples/sample-packing-list.pdf) | See the packing list of the first truck of the sample load list. |
+| [sample-packing-list.xlsx](examples/sample-packing-list.xlsx) | The same packing list in Excel. |
 
 To save a file, open it here and press **Download raw file**.
 
