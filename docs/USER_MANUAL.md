@@ -1,6 +1,6 @@
 # Packing Optimizer — User manual
 
-Version 2.0.2
+Version 2.0.3
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
 Sizes are always in **millimetres**, weights in **kilograms**. The **EN / IT** button at the top changes the language.
@@ -80,7 +80,7 @@ If the sheet changes in Excel after loading, a notice shows the differences: the
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.0.2.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.0.3.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 
@@ -148,6 +148,21 @@ It contains the crate data, the list of pieces, weight and centre of gravity, th
 ## 11. Settings and backups
 
 In **Settings** you set the tolerances and make a backup. Backups are in `%LOCALAPPDATA%\PackingOptimizer\backups`.
+
+### Settings password
+
+At first there is no password. To set one:
+
+1. Open **Settings**, box **Settings password**.
+2. Type the password twice (at least 4 characters) and press **Set password**.
+
+From then on the program asks for it every time you open **Settings**, or **Files and folders** on the start screen. You change or remove it in the same box.
+
+The password prevents changes made by mistake; it does not stop somebody who knows how to open the files of the program.
+
+**Forgotten password:** close the program, open `%LOCALAPPDATA%\PackingOptimizer\config\settings.json` with Notepad, delete the text between the quotes after `"settingsPassword":` (`""` must remain), save and open the program again.
+
+### Light and dark theme
 
 The **Dark theme** / **Light theme** button at the top right changes the colours at once.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.3
+
+- Optional password for the settings. Set it in **Settings**, box **Settings password**. It also covers **Files and folders** on the start screen.
+
 ## 2.0.2
 
 - In English, the usual truck sizes have English names.

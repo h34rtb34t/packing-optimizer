@@ -1,6 +1,6 @@
 # Packing Optimizer — Manuale utente
 
-Versione 2.0.2
+Versione 2.0.3
 
 Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
 Misure sempre in **millimetri**, pesi in **chilogrammi**.
@@ -80,7 +80,7 @@ Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le diffe
 
 ## 1. Installazione
 
-1. Fai doppio clic su `PackingOptimizer_Setup_v2.0.2.exe`. Non servono i diritti di amministratore.
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.0.3.exe`. Non servono i diritti di amministratore.
 2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
 3. Segui le domande e apri il programma dal menu Start.
 
@@ -155,6 +155,19 @@ Carica nell'ordine dei numeri. Se il file è già aperto, chiudilo prima di salv
 
 In **Impostazioni** regoli le tolleranze e crei un backup. I backup sono in
 `%LOCALAPPDATA%\PackingOptimizer\backups`.
+
+### Password delle impostazioni
+
+All'inizio non c'è nessuna password. Per metterne una:
+
+1. Apri **Impostazioni**, riquadro **Password delle impostazioni**.
+2. Scrivi la password due volte (almeno 4 caratteri) e premi **Imposta password**.
+
+Da quel momento il programma la chiede ogni volta che apri **Impostazioni**, oppure **File e cartelle** nella schermata iniziale. Nello stesso riquadro la cambi o la togli.
+
+La password evita modifiche per sbaglio; non è una protezione contro chi sa aprire i file del programma.
+
+**Password dimenticata:** chiudi il programma, apri con il Blocco note `%LOCALAPPDATA%\PackingOptimizer\config\settings.json`, cancella il testo tra le virgolette dopo `"settingsPassword":` (devono restare `""`), salva e riapri il programma.
 
 ### Tema chiaro e scuro
 
