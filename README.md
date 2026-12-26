@@ -28,7 +28,7 @@
 | **Trucks and containers** | Arranges the packages of a whole shipment, truck by truck, and shows weight, balance and free floor. |
 | **Checks while you work** | Overlaps, support, weight, doors and balance are checked every time you move a piece. |
 | **Excel in, Excel out** | Reads a load list from Excel and writes a new one with the same columns and colours. |
-| **Packing lists** | One packing list for each truck, as PDF and as Excel, with consignee, customs code, Incoterms, orders and invoices. |
+| **Packing lists** | One packing list for each truck, as PDF and as Excel, with consignee, customs code, Incoterms, orders and invoices. Your own descriptions in the language of the list, and a copy with prices. |
 | **Printed loading plans** | PDF with views from above and from the side, the loading order and the position of every piece. |
 | **Five languages** | English, French, Spanish, Italian and Arabic, on screen, in PDF and in Excel. The manual is in English and Italian. |
 | **Your company** | Your logo, texts and colour on screen, in PDF and in Excel. |
@@ -116,12 +116,16 @@ One loading plan for each vehicle, with the packages in the order in which they 
 
 One packing list for each truck: "PACKING LIST 1" for the first, "2" for the second. Each one is a PDF and an Excel file with the same content.
 
-1. Press **Packing list data…** and type what the office adds: consignee, final destination, customs code, country of origin, Incoterms, carrier, invoice, delivery details, and the rows of orders and invoices. An empty field prints "N/A". The data stay with the shipment.
+1. Press **Packing list data…** and type what the office adds: consignee, final destination, customs code, country of origin, Incoterms, carrier, invoice, delivery details, and the rows of orders and invoices. An empty field prints "N/A". The data stay with the shipment. For a copy with prices, type the **Value of the goods** of the truck beside its delivery details.
 
 <img src="images/packing-list-data.png" alt="Form with the data of the packing lists: consignee, final destination, customs code, Incoterms, carrier, invoice and delivery details" width="100%">
 
-2. Choose the **Page**, landscape or portrait, and the **Text (pt)** size.
-3. Press **Create packing lists (PDF and Excel)**.
+2. When the load list is written in another language than the packing list, press **Descriptions…**. Each description line is shown once: type beside it the text to print, and press **Save and close**. The program does not translate. It remembers what you type, for this shipment and for the next ones; a line left empty prints as written. For a line that is nearly one you saved before, for example the same machine with another model number, the saved text is offered under the box as **Similar, to check**: press **Use** and correct it. If you empty a box by mistake, its text is shown under it as **Saved in the glossary** and **Use** puts it back; **Close without saving** leaves everything as it was.
+
+<img src="images/packing-list-descriptions.png" alt="Descriptions panel: on the left the lines as written in the load list, on the right the text typed for the packing list; under one emptied box its saved text is offered again, under another empty box a similar saved text, each with the button Use; at the top the buttons Import glossary, Export glossary, Close without saving, Save and close" width="100%">
+
+3. Choose the **Page**, landscape or portrait, and the **Text (pt)** size.
+4. Press **Create packing lists (PDF and Excel)**.
 
 <img src="images/packing-list-print.png" alt="Step 3 with the buttons for loading plans, Excel and packing lists" width="100%">
 
@@ -133,6 +137,12 @@ The list takes number, kind, sizes, weights and contents from the packages:
 - Tags in brackets at the end of a line, such as "(HV-201, HV-202)", go in the column **Tag no.**
 - A missing weight or size prints "n/d", with a note under the table.
 - The packing list is in English, Italian, French or Spanish, as the program is. With Arabic it is in English.
+- The typed descriptions are your **glossary**. It is kept on your PC, for English, French and Spanish lists. **Export glossary…** and **Import glossary…** carry it to another PC; an import never replaces a text typed there. See [Your glossary](#your-glossary).
+- Packages that the load list marks as collected from another place are printed under a title with the name of the place.
+
+**Copy with prices**: for a truck with a value of the goods, the program also writes "… (with prices)". It has one more column for the values and the value of the list under the total.
+
+<img src="images/packing-list-prices.png" alt="Last page of a packing list with prices: packages collected from another place under the title LOADING IN, the column Value and the row TOTAL PL1 under the total" width="100%">
 
 ## Make it yours
 
@@ -170,6 +180,16 @@ The program looks here for a new version when it starts and tells you. It instal
 ## Your data
 
 Shipments, prices and company data stay on your PC, in `%LOCALAPPDATA%\PackingOptimizer`. The program uses the internet only to look for updates.
+
+## Your glossary
+
+The glossary is the list of your description lines with the text you chose to print for each of them on the packing list.
+
+- **It starts empty.** The program comes without any description text and does not translate. You fill the glossary as you work, in **Descriptions…**.
+- **It is yours and it stays on your PC**, in the file `%LOCALAPPDATA%\PackingOptimizer\data\glossary.json`. It is not sent anywhere.
+- **An update never replaces it or empties it.** It also stays when you uninstall the program.
+- **A copy is one file.** **Export glossary…** writes it, for a backup or for another PC; **Import glossary…** adds the lines of a copy and never replaces a text typed on that PC.
+- **A text leaves the glossary only when you say so**: empty its box and press **Save and close**. Before you save, the emptied box shows the saved text and **Use** puts it back.
 
 ## Limits
 

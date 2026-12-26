@@ -1,6 +1,6 @@
 # Packing Optimizer — User manual
 
-Version 2.2.0
+Version 2.3.2
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
 Sizes are always in **millimetres**, weights in **kilograms**. The list at the top changes the language: Italian, English, French, Spanish or Arabic. Arabic is read from the right; the drawings stay as they are. Names you typed yourself are not translated.
@@ -77,8 +77,9 @@ Orange notices are about doors, balance and missing weights. If weights are miss
 **Packing lists**: **Create packing lists (PDF and Excel)** writes one packing list for each truck that carries packages: "PACKING LIST 1" for the first truck, "2" for the second, and so on. Each one is a PDF and an Excel file with the same content, and the PDF opens by itself.
 
 1. Press **Packing list data…** and type what the office adds: consignee, final destination, customs code, country of origin, documentary credit, Incoterms, carrier, invoice, delivery details for each truck, and the rows of orders, invoices or delivery notes. An empty field prints "N/A". **Save and close** keeps the data with the shipment.
-2. Choose the **Page**: landscape or portrait. The **Text (pt)** starts at 12 in landscape and 15 in portrait; change it from 8 to 18 when a list must be larger or smaller.
-3. Press **Create packing lists (PDF and Excel)**.
+2. For a list in English, French or Spanish, press **Descriptions…** and type the text to print for each line (see below).
+3. Choose the **Page**: landscape or portrait. The **Text (pt)** starts at 12 in landscape and 15 in portrait; change it from 8 to 18 when a list must be larger or smaller.
+4. Press **Create packing lists (PDF and Excel)**.
 
 What the list takes from the packages:
 
@@ -88,7 +89,22 @@ What the list takes from the packages:
 - A missing net or gross weight or size prints "n/d", with a note under the table. The totals add up what is there; a missing tare counts as 0.
 - With a customs code the table of orders and invoices is printed; without it, or with **Domestic shipment**, the table of delivery notes.
 
-The words of the packing list follow the language of the program in English, Italian, French and Spanish. With Arabic the packing list is in English. The descriptions stay as they are in the load list.
+The words of the packing list follow the language of the program in English, Italian, French and Spanish. With Arabic the packing list is in English.
+
+**Descriptions in the language of the list**: the program does not translate. **Descriptions…** shows each description line of the load list once, and beside it a box for the text to print on the packing list in English, French or Spanish.
+
+1. Type the text beside the lines you want, and press **Save and close**.
+2. From then on such a line prints with your text, in this shipment and in every later one. Capitals, accents and spacing do not matter; the quantity and the tags are not part of the line.
+3. Under an empty box the program may show **Similar, to check:** with the text you saved for a line that is nearly the same, for example the same machine with another model number, and the line it comes from. **Use** puts that text in the box: correct it there. It is never printed unless you use it.
+4. If you empty a box that had a text, the program shows **Saved in the glossary:** with that text under the box. **Use** puts it back. A box left empty is saved as empty: **Save and close** then removes that text from the glossary.
+5. **Close without saving** closes the descriptions and keeps the glossary as it was.
+6. A line left empty prints as written. After the lists are made, the program says how many lines are still like that.
+
+With the program in Italian the list prints the descriptions as written. The texts stay in a file on this PC. **Export glossary…** writes a copy to carry to another PC. **Import glossary…** takes the lines of a copy: it adds what is missing and never replaces a text typed here.
+
+**Packages collected from another place**: when the load list marks packages with the colour of a pickup place, the packing list prints them after the others, under a title with the name of the place ("LOADING IN: …"). To keep one table in the order of the truck, untick **Packages collected from another place under a title with the name of the place** in **Packing list data…**.
+
+**Copy with prices**: in **Packing list data…**, type the **Value of the goods** of a truck beside its delivery details, such as 12500.00 or 12.500,00. The program then writes a second packing list for that truck, "… (with prices)". It has one more column, **Value**, left empty beside each package, and the value of the list in the row "TOTAL PL1:" under the total. The currency is the one of **My company**. A value that cannot be read is reported, and no copy is made.
 
 If the sheet changes in Excel after loading, a notice shows the differences: the update takes them and leaves the packages where they are.
 
@@ -98,7 +114,7 @@ If the sheet changes in Excel after loading, a notice shows the differences: the
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.2.0.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.3.2.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 

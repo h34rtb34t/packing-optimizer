@@ -1,6 +1,6 @@
 # Packing Optimizer — Manuale utente
 
-Versione 2.2.0
+Versione 2.3.2
 
 Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
 Misure sempre in **millimetri**, pesi in **chilogrammi**. L'elenco in alto cambia la lingua: italiano, inglese, francese, spagnolo o arabo. L'arabo si legge da destra; i disegni restano come sono. I nomi scritti da te non vengono tradotti.
@@ -77,8 +77,9 @@ Gli avvisi arancioni riguardano porte, equilibrio e pesi mancanti. Se mancano pe
 **Packing list**: **Crea packing list (PDF ed Excel)** scrive un packing list per ogni camion che porta colli: "PACKING LIST 1" per il primo camion, "2" per il secondo, e così via. Ognuno è un PDF e un file Excel con lo stesso contenuto, e il PDF si apre da solo.
 
 1. Premi **Dati del packing list…** e scrivi ciò che aggiunge l'ufficio: destinatario, destinazione finale, codice doganale, paese di origine, credito documentario, resa (Incoterms), trasportatore, fattura, dettagli di consegna per ogni camion, e le righe di ordini, fatture o DDT. Un campo vuoto è stampato "N/A". **Salva e chiudi** tiene i dati con la spedizione.
-2. Scegli la **Pagina**: orizzontale o verticale. Il **Testo (pt)** parte da 12 in orizzontale e da 15 in verticale; cambialo da 8 a 18 quando una lista deve essere più grande o più piccola.
-3. Premi **Crea packing list (PDF ed Excel)**.
+2. Per una lista in inglese, francese o spagnolo, premi **Descrizioni…** e scrivi il testo da stampare per ogni riga (vedi sotto).
+3. Scegli la **Pagina**: orizzontale o verticale. Il **Testo (pt)** parte da 12 in orizzontale e da 15 in verticale; cambialo da 8 a 18 quando una lista deve essere più grande o più piccola.
+4. Premi **Crea packing list (PDF ed Excel)**.
 
 Che cosa la lista prende dai colli:
 
@@ -88,7 +89,22 @@ Che cosa la lista prende dai colli:
 - Un peso netto o lordo o una misura mancante è stampato "n/d", con una nota sotto la tabella. I totali sommano ciò che c'è; una tara mancante vale 0.
 - Con il codice doganale si stampa la tabella di ordini e fatture; senza, o con **Spedizione nazionale**, la tabella dei DDT.
 
-Le parole del packing list seguono la lingua del programma in italiano, inglese, francese e spagnolo. Con l'arabo il packing list è in inglese. Le descrizioni restano come sono nella lista di carico.
+Le parole del packing list seguono la lingua del programma in italiano, inglese, francese e spagnolo. Con l'arabo il packing list è in inglese.
+
+**Descrizioni nella lingua della lista**: il programma non traduce. **Descrizioni…** mostra una volta ogni riga di descrizione della lista di carico, e accanto una casella per il testo da stampare sul packing list in inglese, francese o spagnolo.
+
+1. Scrivi il testo accanto alle righe che vuoi, e premi **Salva e chiudi**.
+2. Da allora quella riga è stampata con il tuo testo, in questa spedizione e in tutte le successive. Maiuscole, accenti e spazi non contano; la quantità e i tag non fanno parte della riga.
+3. Sotto una casella vuota il programma può mostrare **Simile, da controllare:** con il testo salvato per una riga quasi uguale, per esempio la stessa macchina con un altro numero di modello, e la riga da cui viene. **Usa** mette quel testo nella casella: correggilo lì. Non è mai stampato se non lo usi.
+4. Se svuoti una casella che aveva un testo, il programma mostra **Salvato nel glossario:** con quel testo sotto la casella. **Usa** lo rimette. Una casella lasciata vuota è salvata vuota: **Salva e chiudi** toglie allora quel testo dal glossario.
+5. **Chiudi senza salvare** chiude le descrizioni e lascia il glossario com'era.
+6. Una riga lasciata vuota è stampata come scritta. Dopo aver creato le liste, il programma dice quante righe sono ancora così.
+
+Con il programma in italiano la lista stampa le descrizioni come scritte. I testi restano in un file su questo PC. **Esporta glossario…** ne scrive una copia da portare su un altro PC. **Importa glossario…** prende le righe di una copia: aggiunge ciò che manca e non sostituisce mai un testo scritto qui.
+
+**Colli ritirati in un altro luogo**: quando la lista di carico segna dei colli con il colore di un luogo di ritiro, il packing list li stampa dopo gli altri, sotto un titolo con il nome del luogo ("CARICO PRESSO: …"). Per avere una sola tabella nell'ordine del camion, togli la spunta a **Colli ritirati in un altro luogo sotto un titolo con il nome del luogo** in **Dati del packing list…**.
+
+**Copia con prezzi**: in **Dati del packing list…** scrivi il **Valore della merce** di un camion accanto ai suoi dettagli di consegna, per esempio 12500,00 o 12.500,00. Il programma scrive allora un secondo packing list per quel camion, "… (con prezzi)". Ha una colonna in più, **Valore**, lasciata vuota accanto a ogni collo, e il valore della lista nella riga "TOTALE PL1:" sotto il totale. La valuta è quella di **La mia azienda**. Un valore che non si riesce a leggere è segnalato, e la copia non viene fatta.
 
 Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le differenze: **Aggiorna** le prende e lascia i colli dove sono.
 
@@ -98,7 +114,7 @@ Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le diffe
 
 ## 1. Installazione
 
-1. Fai doppio clic su `PackingOptimizer_Setup_v2.2.0.exe`. Non servono i diritti di amministratore.
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.3.2.exe`. Non servono i diritti di amministratore.
 2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
 3. Segui le domande e apri il programma dal menu Start.
 

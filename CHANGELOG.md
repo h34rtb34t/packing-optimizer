@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.3.2
+
+- Descriptions in the language of the packing list. In **3 Print and Excel**, **Descriptions…** shows each description line of the load list and a box for the text to print in English, French or Spanish. The program does not translate: it remembers what you type, for this shipment and the next ones.
+- **Similar, to check**: under an empty box the program offers the text you saved for a line that is nearly the same, for example the same machine with another model number, and shows the line it comes from. **Use** puts it in the box to be corrected. It is never printed unless you use it.
+- An emptied box shows the text saved for its line, **Saved in the glossary**, and **Use** puts it back. **Close without saving** leaves the glossary as it was.
+- The glossary starts empty and stays on your PC, in `%LOCALAPPDATA%\PackingOptimizer\data\glossary.json`. An update never replaces it.
+- **Import glossary…** and **Export glossary…** carry the typed texts from one PC to another. An import adds what is missing and never replaces a text typed here.
+- Packages collected from another place are printed under a title with the name of the place ("LOADING IN: …"). This can be switched off in **Packing list data…**.
+- Copy with prices. With a **Value of the goods** typed for a truck, the program also writes "… (with prices)": one more column, and the value of the list under the total.
+
 ## 2.2.0
 
 - Packing lists. In **3 Print and Excel**, **Create packing lists (PDF and Excel)** writes one packing list for each truck: "PACKING LIST 1", "2"… Each one is a PDF and an Excel file with the same content.
