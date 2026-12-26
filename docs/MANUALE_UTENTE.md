@@ -1,6 +1,6 @@
 # Packing Optimizer — Manuale utente
 
-Versione 2.3.2
+Versione 2.4.1
 
 Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
 Misure sempre in **millimetri**, pesi in **chilogrammi**. L'elenco in alto cambia la lingua: italiano, inglese, francese, spagnolo o arabo. L'arabo si legge da destra; i disegni restano come sono. I nomi scritti da te non vengono tradotti.
@@ -13,6 +13,8 @@ Il programma si apre in modo semplice. Quattro passi:
 2. **Cassa**: **Best Fit** (la sceglie il programma), **Dalla libreria** o **Su misura**.
 3. **Controlla**: si trascinano i pezzi nella vista dall'alto, di lato o in 3D. Sotto: Gira, Corica, Capovolgi, Blocca, Togli. **Sistema tu** rimette tutto in ordine.
 4. **Stampa**: piano di carico in PDF.
+
+**Blocca** tiene fermo il pezzo selezionato: non si trascina e **Sistema tu** non lo sposta. Sul pezzo compare un piccolo lucchetto, e il pulsante resta acceso con la scritta **Sblocca** finché non lo premi di nuovo.
 
 La spedizione si salva da sola passando al passo 3. **AVANZATE** apre il programma completo, **SEMPLICE** torna indietro.
 
@@ -60,17 +62,24 @@ I prezzi restano nel programma: non compaiono nei PDF e nei file Excel.
 
 **Partire da zero**: **Nuova spedizione camion**, poi **+ Camion** e **+ Collo**.
 
-**1 Colli e camion**: controlla la misura di ogni camion. Quella proposta è una misura usuale: **va confermata con il trasportatore**. Se il pianale non basta la riga diventa rossa.
+Una spedizione camion nuova si salva dopo la prima modifica: se la apri per sbaglio e la lasci com'è, non resta nell'elenco. In **Spedizioni recenti**, **Elimina** cancella una spedizione per sempre, dopo una domanda.
+
+**1 Colli e camion**: controlla la misura di ogni camion. L'elenco ha furgoni, camion piccoli, camion grandi e container, ognuno sotto il suo titolo. Le cifre sono usuali o pubblicate: **vanno confermate con il trasportatore o sul mezzo**. Se il pianale non basta la riga diventa rossa.
+
+- **Passaruota**: la larghezza del pianale tra i passaruota, in mm. Vuoto se non ci sono. Il programma dice quali colli sono troppo larghi per passarci e quali stanno contro una parete, dove i passaruota possono dare fastidio.
+- **Portata kg**: quanto può portare il mezzo. Due misure, Daily 17,5 e 19,6 m³, non ce l'hanno: scrivila dal libretto. Fino ad allora il programma dice che manca e non controlla il peso.
+- Le misure segnate **(tipica)** o **(tipico)** sono allestimenti comuni dei camion piccoli. La porta non è nota: il programma usa la misura interna e scrive **Porta non verificata** finché non scrivi la porta.
 
 Per un camion diverso scegli **Personalizzata…** in fondo all'elenco delle misure, scrivi i numeri, dai un nome e premi **Salva misura**: resta nell'elenco per le prossime spedizioni. **Togli misura dall'elenco** la elimina; i camion che la usano tengono i loro numeri.
 
 **2 Controlla**: una scheda per camion, cabina a sinistra e porte a destra. La sagoma del camion (o del container sul suo telaio) attorno al carico serve solo a orientarsi: è generica e non entra nei controlli. Trascina i colli, oppure **Sistema tu**. Con un collo selezionato:
 
+- **Blocca**: tiene fermo il collo. Compare un piccolo lucchetto, e il pulsante resta acceso con la scritta **Sblocca**.
 - **Regge altri colli**: solo così il programma può metterne altri sopra. All'inizio nessun collo ne regge altri.
 - **Camion**: sposta il collo su un altro camion.
 - **Togli**: lo lascia a terra.
 
-Gli avvisi arancioni riguardano porte, equilibrio e pesi mancanti. Se mancano pesi, peso totale ed equilibrio non sono sicuri.
+Gli avvisi arancioni riguardano porte, passaruota, equilibrio, portata mancante e pesi mancanti. Se mancano pesi, peso totale ed equilibrio non sono sicuri.
 
 **3 Stampa ed Excel**: un PDF per camion, e **Esporta Excel** scrive una lista nuova con le stesse colonne, colori e formule. Non sovrascrive mai un file. I titoli delle colonne sono nella lingua del programma; si caricano liste con titoli in una qualsiasi di queste lingue.
 
@@ -79,7 +88,8 @@ Gli avvisi arancioni riguardano porte, equilibrio e pesi mancanti. Se mancano pe
 1. Premi **Dati del packing list…** e scrivi ciò che aggiunge l'ufficio: destinatario, destinazione finale, codice doganale, paese di origine, credito documentario, resa (Incoterms), trasportatore, fattura, dettagli di consegna per ogni camion, e le righe di ordini, fatture o DDT. Un campo vuoto è stampato "N/A". **Salva e chiudi** tiene i dati con la spedizione.
 2. Per una lista in inglese, francese o spagnolo, premi **Descrizioni…** e scrivi il testo da stampare per ogni riga (vedi sotto).
 3. Scegli la **Pagina**: orizzontale o verticale. Il **Testo (pt)** parte da 12 in orizzontale e da 15 in verticale; cambialo da 8 a 18 quando una lista deve essere più grande o più piccola.
-4. Premi **Crea packing list (PDF ed Excel)**.
+4. Scegli le **Colonne**: **Solite**, oppure una serie tua (vedi sotto).
+5. Premi **Crea packing list (PDF ed Excel)**.
 
 Che cosa la lista prende dai colli:
 
@@ -90,6 +100,15 @@ Che cosa la lista prende dai colli:
 - Con il codice doganale si stampa la tabella di ordini e fatture; senza, o con **Spedizione nazionale**, la tabella dei DDT.
 
 Le parole del packing list seguono la lingua del programma in italiano, inglese, francese e spagnolo. Con l'arabo il packing list è in inglese.
+
+**Colonne del packing list**: **Scegli colonne…** mostra le colonne della lista.
+
+1. Togli il segno alle colonne da non stampare. Le descrizioni restano sempre, e devono restare almeno quattro colonne.
+2. Sposta una colonna con le frecce: la prima riga è la prima colonna a sinistra.
+3. Scrivi un altro titolo dove serve. Vale per la lingua della lista indicata lì; una casella vuota tiene il titolo solito.
+4. Dai un nome alle colonne e premi **Salva e chiudi**. I prossimi packing list le usano finché non ne scegli altre. **Elimina** le toglie dall'elenco.
+
+Senza la colonna **Tag n.** i tag sono stampati tra parentesi dopo la descrizione. La colonna del valore resta in fondo. Le colonne solite non si possono cambiare: puoi sempre tornare a quelle.
 
 **Descrizioni nella lingua della lista**: il programma non traduce. **Descrizioni…** mostra una volta ogni riga di descrizione della lista di carico, e accanto una casella per il testo da stampare sul packing list in inglese, francese o spagnolo.
 
@@ -114,7 +133,7 @@ Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le diffe
 
 ## 1. Installazione
 
-1. Fai doppio clic su `PackingOptimizer_Setup_v2.3.2.exe`. Non servono i diritti di amministratore.
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.4.1.exe`. Non servono i diritti di amministratore.
 2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
 3. Segui le domande e apri il programma dal menu Start.
 
@@ -203,9 +222,27 @@ La password evita modifiche per sbaglio; non è una protezione contro chi sa apr
 
 **Password dimenticata:** chiudi il programma, apri con il Blocco note `%LOCALAPPDATA%\PackingOptimizer\config\settings.json`, cancella il testo tra le virgolette dopo `"settingsPassword":` (devono restare `""`), salva e riapri il programma.
 
-### Tema chiaro e scuro
+### Temi e colori
 
-Il pulsante **Tema scuro** / **Tema chiaro**, in alto a destra, cambia i colori subito. La scelta resta salvata.
+Scegli il tema dall'elenco in alto a destra: **Chiaro**, **Scuro**, **Oceano**, **Foresta**, **Sabbia**, **Grafite** o **Alto contrasto**. I colori cambiano subito e la scelta resta salvata.
+
+Per avere colori tuoi, premi **Temi e componenti** nella pagina iniziale:
+
+1. Scegli il tema da cui partire.
+2. Sotto **I miei colori** scegli sfondo, riquadri, testo, fascia a sinistra e pulsanti principali: clicca un campione o scrivi le sei cifre di un colore, per esempio 1F5FA8. Il programma li mostra mentre scegli.
+3. Premi **Salva**. Nell'elenco dei temi sono **I miei colori**. **Annulla** torna al tema in uso.
+
+Un testo che non si leggerebbe sui colori scelti viene schiarito o scurito da solo. Il colore di **La mia azienda** va sui pulsanti dei temi del programma, tranne **Alto contrasto**. **I miei colori** e i temi dei componenti aggiuntivi tengono i loro.
+
+### Componenti aggiuntivi
+
+Un componente aggiuntivo è un file, `.poaddon`, che aggiunge cose al programma: temi, misure di camion, oggetti, casse, colonne del packing list e lingue. Contiene solo dati, mai programmi. I componenti stanno con i tuoi dati e un aggiornamento non li tocca.
+
+- **Importa file…** in **Temi e componenti** legge il file, mostra che cosa contiene e chiede conferma prima di aggiungerlo. Un file con un errore è rifiutato, e il programma dice dov'è l'errore. Un componente con lo stesso nome sostituisce quello di prima.
+- **Spegni** toglie le sue cose senza cancellarlo; **Accendi** le riporta. **Togli** lo cancella da questo PC.
+- Gli oggetti e le casse che hai già non sono mai sostituiti. Quando un componente è spento o tolto, gli oggetti e le casse che hai modificato restano, e così le casse usate da una spedizione o con un prezzo.
+- **Crea un componente**: scrivi un nome, segna che cosa metterci (i tuoi colori, le tue misure di camion, le tue colonne del packing list, una categoria di oggetti o di casse) e premi **Salva componente…**. Importa il file su un altro PC.
+- **File per una nuova lingua…** scrive un file con tutti i testi del programma in italiano e in inglese. Cambia i testi inglesi nella nuova lingua, il nome e il codice della lingua (`"culture"`), e importalo. Un testo che manca resta in inglese. Lascia come sono le parti tra parentesi graffe, come `{0}`.
 
 ### Aggiornamenti
 

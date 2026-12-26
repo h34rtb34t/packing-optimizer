@@ -1,6 +1,6 @@
 # Packing Optimizer — User manual
 
-Version 2.3.2
+Version 2.4.1
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
 Sizes are always in **millimetres**, weights in **kilograms**. The list at the top changes the language: Italian, English, French, Spanish or Arabic. Arabic is read from the right; the drawings stay as they are. Names you typed yourself are not translated.
@@ -13,6 +13,8 @@ The program opens in simple mode. Four steps:
 2. **Crate**: **Best Fit** (the program chooses it), **From library** or **Made to measure**.
 3. **Check**: drag the pieces in the top view, side view or in 3D. Below: Rotate, Lay down, Flip, Lock, Remove. **Arrange** puts everything in order again.
 4. **Print**: loading plan as PDF.
+
+**Lock** keeps the selected piece where it is: it cannot be dragged and **Arrange** does not move it. The piece shows a small padlock, and the button stays lit and reads **Unlock** until you press it again.
 
 The shipment saves itself when you go to step 3. **ADVANCED** opens the full program, **SIMPLE** goes back.
 
@@ -60,17 +62,24 @@ Prices stay in the program: they do not appear in PDF and Excel files.
 
 **Starting from nothing**: **New truck shipment**, then **+ Truck** and **+ Package**.
 
-**1 Packages and trucks**: check the size of each truck. The one proposed is a usual size: **confirm it with the carrier**. If the floor is too short the row turns red.
+A new truck shipment is saved after the first change: one opened by mistake and left as it was does not stay in the list. In **Recent shipments**, **Delete** removes a shipment for good, after a question.
+
+**1 Packages and trucks**: check the size of each truck. The list has vans, small trucks, large trucks and containers, each under its heading. The figures are usual or published ones: **confirm them with the carrier or on the vehicle**. If the floor is too short the row turns red.
+
+- **Wheel arches**: the width of the floor between them, in mm. Empty when there are none. The program tells you which packages are too wide to pass between them, and which stand against a wall, where the arches may be in the way.
+- **Limit kg**: how much the vehicle may carry. Two sizes, Daily 17.5 and 19.6 m³, have none: type it from the registration document. Until then the program says that it is missing and does not check the weight.
+- Sizes marked **(typical)** are common bodies of small trucks. Their door is not known: the program uses the inside size and says **Door not checked** until you type the door.
 
 For a different truck choose **Custom…** at the end of the list of sizes, type the numbers, give it a name and press **Save size**: it stays in the list for the next shipments. **Remove size from the list** deletes it; trucks that use it keep their numbers.
 
 **2 Check**: one tab per truck, cab on the left and doors on the right. The outline of the truck (or of the container on its chassis) only helps you to see the direction: it is generic and is not part of the checks. Drag the packages, or press **Arrange**. With a package selected:
 
+- **Lock**: keeps the package where it is. It shows a small padlock, and the button stays lit and reads **Unlock**.
 - **Can carry others**: only then may the program put others on top. At first no package carries others.
 - **Truck**: moves the package to another truck.
 - **Remove**: leaves it on the ground.
 
-Orange notices are about doors, balance and missing weights. If weights are missing, total weight and balance are not certain.
+Orange notices are about doors, wheel arches, balance, a missing load limit and missing weights. If weights are missing, total weight and balance are not certain.
 
 **3 Print and Excel**: one PDF per truck, and **Export Excel** writes a new list with the same columns, colours and formulas. It never overwrites a file. The headings are in the language of the program; lists with headings in any of these languages can be loaded.
 
@@ -79,7 +88,8 @@ Orange notices are about doors, balance and missing weights. If weights are miss
 1. Press **Packing list data…** and type what the office adds: consignee, final destination, customs code, country of origin, documentary credit, Incoterms, carrier, invoice, delivery details for each truck, and the rows of orders, invoices or delivery notes. An empty field prints "N/A". **Save and close** keeps the data with the shipment.
 2. For a list in English, French or Spanish, press **Descriptions…** and type the text to print for each line (see below).
 3. Choose the **Page**: landscape or portrait. The **Text (pt)** starts at 12 in landscape and 15 in portrait; change it from 8 to 18 when a list must be larger or smaller.
-4. Press **Create packing lists (PDF and Excel)**.
+4. Choose the **Columns**: **Usual**, or a set of your own (see below).
+5. Press **Create packing lists (PDF and Excel)**.
 
 What the list takes from the packages:
 
@@ -90,6 +100,15 @@ What the list takes from the packages:
 - With a customs code the table of orders and invoices is printed; without it, or with **Domestic shipment**, the table of delivery notes.
 
 The words of the packing list follow the language of the program in English, Italian, French and Spanish. With Arabic the packing list is in English.
+
+**Columns of the packing list**: **Choose columns…** shows the columns of the list.
+
+1. Untick the columns not to print. The descriptions always stay, and at least four columns must remain.
+2. Move a column with the arrows: the first line is the first column on the left.
+3. Type another title where you need one. It applies to the language of the list shown there; an empty box keeps the usual title.
+4. Give the columns a name and press **Save and close**. The next packing lists use them until you choose others. **Delete** takes them off the list.
+
+Without the column **Tag no.** the tags are printed in brackets after the description. The column with the value stays last. The usual columns cannot be changed, so you can always go back to them.
 
 **Descriptions in the language of the list**: the program does not translate. **Descriptions…** shows each description line of the load list once, and beside it a box for the text to print on the packing list in English, French or Spanish.
 
@@ -114,7 +133,7 @@ If the sheet changes in Excel after loading, a notice shows the differences: the
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.3.2.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.4.1.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 
@@ -196,9 +215,27 @@ The password prevents changes made by mistake; it does not stop somebody who kno
 
 **Forgotten password:** close the program, open `%LOCALAPPDATA%\PackingOptimizer\config\settings.json` with Notepad, delete the text between the quotes after `"settingsPassword":` (`""` must remain), save and open the program again.
 
-### Light and dark theme
+### Themes and colours
 
-The **Dark theme** / **Light theme** button at the top right changes the colours at once.
+Choose the theme from the list at the top right: **Light**, **Dark**, **Ocean**, **Forest**, **Sand**, **Graphite** or **High contrast**. The colours change at once and the choice is kept.
+
+For colours of your own, press **Themes and add-ons** on the start page:
+
+1. Choose the theme to start from.
+2. Under **My colours** choose background, panels, text, side strip and main buttons: click a sample or type the six digits of a colour, such as 1F5FA8. The program shows them while you choose.
+3. Press **Save**. They are in the list of themes as **My colours**. **Undo** goes back to the theme in use.
+
+A text that could not be read on the colours chosen is made lighter or darker by itself. The colour of **My company** goes on the buttons of the themes of the program, except **High contrast**. **My colours** and the themes of add-ons keep their own.
+
+### Add-ons
+
+An add-on is a file, `.poaddon`, that adds things to the program: themes, truck sizes, objects, crates, packing list columns and languages. It holds only data, never programs. The add-ons are kept with your data and an update does not touch them.
+
+- **Import file…** in **Themes and add-ons** reads the file, shows what is in it and asks before adding it. A file with a mistake is refused, and the program says where the mistake is. An add-on with the same name replaces the one before.
+- **Switch off** takes its things away without deleting the add-on; **Switch on** brings them back. **Remove** deletes it from this PC.
+- Objects and crates you already have are never replaced. When an add-on is switched off or removed, the objects and crates you changed stay, and so do the crates that a shipment uses or that have a price.
+- **Make an add-on**: type a name, tick what to put in it (your colours, your truck sizes, your packing list columns, a category of objects or crates) and press **Save add-on…**. Import the file on another PC.
+- **File for a new language…** writes a file with every text of the program in Italian and in English. Change the English texts into the new language, the name and the code of the language (`"culture"`), and import it. A text left out stays in English. Leave the parts in curly brackets, such as `{0}`, as they are.
 
 ### Updates
 

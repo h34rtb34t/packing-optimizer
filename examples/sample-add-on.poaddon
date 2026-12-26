@@ -1,0 +1,42 @@
+{
+  // An add-on is a text file: change what you like and import it from "Themes and add-ons".
+  // Every part is optional. Lengths are in millimetres, weights in kilograms, colours in six digits.
+  "format": 1,
+  "name": "Sample add-on",
+  "author": "Example Ltd",
+  "version": "1.0",
+  "description": "A theme, two truck sizes, a crate, two objects and a short packing list.",
+  "themes": [
+    {
+      "name": "Steel",
+      "colors": { "background": "E8ECEF", "panels": "FAFBFC", "text": "1F2A33", "sideBar": "37474F", "buttons": "00695C", "highContrast": false }
+    }
+  ],
+  "truckSizes": [
+    // "archWidthMm" is the width between the wheel arches; leave it out when there are none.
+    { "name": "Sample minibus", "lengthMm": 2400, "widthMm": 1600, "heightMm": 1500, "doorWidthMm": 1300, "doorHeightMm": 1350, "maxLoadKg": 700, "archWidthMm": 1200 },
+    { "name": "Sample trailer 8 m", "lengthMm": 8000, "widthMm": 2450, "heightMm": 2400, "doorWidthMm": 2400, "doorHeightMm": 2300, "maxLoadKg": 9000 }
+  ],
+  "crates": [
+    {
+      "code": "SAMPLE-CRATE-1", "name": "Sample crate 1200 x 800 x 900", "category": "Sample add-on",
+      "internalLengthMm": 1200, "internalWidthMm": 800, "internalHeightMm": 900, "crateTareWeightKg": 55, "maxPayloadKg": 600, "maxGrossWeightKg": 655
+    }
+  ],
+  "objects": [
+    { "code": "SAMPLE-MOTOR-1", "name": "Sample motor 4 kW", "category": "Sample add-on", "lengthMm": 420, "widthMm": 260, "heightMm": 300, "weightKg": 38 },
+    { "code": "SAMPLE-DRUM-1", "name": "Sample drum 60 l", "category": "Sample add-on", "shapeTemplate": "CylinderVertical", "lengthMm": 390, "widthMm": 390, "heightMm": 620, "weightKg": 45 }
+  ],
+  "layouts": [
+    {
+      "name": "Short list",
+      "columns": [
+        { "id": "number", "titles": { "en": "Box" } },
+        { "id": "description", "titles": { "en": "Contents" } },
+        { "id": "quantity" },
+        { "id": "net" },
+        { "id": "gross" }
+      ]
+    }
+  ]
+}

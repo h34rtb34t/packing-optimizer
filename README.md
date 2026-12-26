@@ -12,6 +12,7 @@
   <a href="#install">Install</a> ·
   <a href="#pack-a-crate-in-four-steps">Pack a crate</a> ·
   <a href="#load-a-truck-from-an-excel-list">Load a truck</a> ·
+  <a href="#load-a-van">Load a van</a> ·
   <a href="#5-create-the-packing-lists">Packing lists</a> ·
   <a href="#try-it-with-the-sample-files">Sample files</a> ·
   <a href="docs/USER_MANUAL.md">Manual</a> ·
@@ -25,13 +26,13 @@
 | You need | The program |
 |---|---|
 | **Crates and pallets** | Finds the smallest crate that holds everything, or the cheapest one once you have entered your prices. |
-| **Trucks and containers** | Arranges the packages of a whole shipment, truck by truck, and shows weight, balance and free floor. |
+| **Vans, trucks and containers** | Arranges the packages of a whole shipment, vehicle by vehicle, and shows weight, balance and free floor. 39 usual sizes to choose from, and your own. |
 | **Checks while you work** | Overlaps, support, weight, doors and balance are checked every time you move a piece. |
 | **Excel in, Excel out** | Reads a load list from Excel and writes a new one with the same columns and colours. |
 | **Packing lists** | One packing list for each truck, as PDF and as Excel, with consignee, customs code, Incoterms, orders and invoices. Your own descriptions in the language of the list, and a copy with prices. |
 | **Printed loading plans** | PDF with views from above and from the side, the loading order and the position of every piece. |
 | **Five languages** | English, French, Spanish, Italian and Arabic, on screen, in PDF and in Excel. The manual is in English and Italian. |
-| **Your company** | Your logo, texts and colour on screen, in PDF and in Excel. |
+| **Your company** | Your logo, texts and colour on screen, in PDF and in Excel. Seven themes, or your own colours. |
 | **Library included** | 40 crates and pallets, and more than 1,500 parts: pumps, burners, fans, motors, valves and others. |
 | **Vendor catalogues** | Adds new parts from Excel or CSV price lists, tables in PDF catalogues and folders of STEP models. |
 
@@ -110,7 +111,7 @@ One loading plan for each vehicle, with the packages in the order in which they 
 <p align="center"><img src="images/truck-plan.png" alt="Printed truck loading plan" width="70%"></p>
 
 > [!NOTE]
-> The truck sizes offered by the program are usual ones. Confirm the real sizes with the carrier.
+> The list has 39 sizes: vans, small trucks, large trucks and containers. The figures are usual or published ones; names of vehicles only say which size it is. Confirm the real sizes with the carrier.
 
 ### 5. Create the packing lists
 
@@ -144,6 +145,63 @@ The list takes number, kind, sizes, weights and contents from the packages:
 
 <img src="images/packing-list-prices.png" alt="Last page of a packing list with prices: packages collected from another place under the title LOADING IN, the column Value and the row TOTAL PL1 under the total" width="100%">
 
+## Load a van
+
+**Example:** four packages, 800 kg, in a large van. No Excel list is needed.
+
+1. Press **New truck shipment** and choose the vehicle under **Size**. The list has vans, small trucks, large trucks and containers.
+
+<img src="images/van-size.png" alt="A van chosen from the list of sizes, with its inside size, door, wheel arches and load limit, and four packages" width="100%">
+
+2. Type the packages and press **Next**. The program arranges them. It names the packages that are too wide to pass between the wheel arches, and those that stand against a wall, where the arches may be in the way.
+3. Drag a package where you want it and press **Lock** to keep it there. The button stays lit and the package shows a small padlock.
+
+<img src="images/van-check.png" alt="Van seen from above and from the side: one package is locked and shows a padlock, the button Unlock is lit" width="100%">
+
+<details>
+<summary><b>The 34 vans and small trucks in the list</b></summary>
+
+| Vehicle | Inside L × W × H, mm | Between wheel arches, mm | Door W × H, mm | Load limit, kg |
+|---|---|---|---|---|
+| Doblò / Berlingo / Partner short | 1,817 × 1,527 × 1,200 | 1,229 | 1,241 × 1,196 | 982 |
+| Doblò / Berlingo / Partner long | 2,167 × 1,527 × 1,243 | 1,229 | 1,241 × 1,196 | 927 |
+| Kangoo short | 1,806 × 1,570 × 1,215 | 1,248 | 1,256 × 1,115 | 677 |
+| Kangoo long | 2,230 × 1,570 × 1,215 | 1,248 | 1,256 × 1,115 | 975 |
+| Caddy / Transit Connect short | 1,797 × 1,556 × 1,272 | 1,230 | 1,234 × 1,122 | 722 |
+| Caddy / Transit Connect long | 2,150 × 1,556 × 1,272 | 1,230 | 1,234 × 1,122 | 734 |
+| Scudo / Expert / Jumpy standard | 2,512 × 1,628 × 1,397 | 1,258 | 1,220 × 1,220 | 1,109 |
+| Scudo / Expert / Jumpy long | 2,862 × 1,628 × 1,397 | 1,258 | 1,220 × 1,220 | 1,121 |
+| Trafic L1H1 | 2,537 × 1,662 × 1,387 | 1,268 | 1,255 × 1,320 | 881 |
+| Trafic L2H1 | 2,937 × 1,662 × 1,387 | 1,268 | 1,255 × 1,320 | 1,065 |
+| Vito L2 | 2,813 × 1,685 × 1,252 | 1,270 | 1,391 × 1,252 | 819 |
+| Vito L3 | 3,016 × 1,685 × 1,252 | 1,270 | 1,391 × 1,252 | 792 |
+| Transporter / Transit Custom L1 | 2,602 × 1,777 × 1,267 | 1,392 | 1,335 × 1,267 | 767 |
+| Transporter / Transit Custom L2 | 3,002 × 1,777 × 1,267 | 1,392 | 1,335 × 1,267 | 767 |
+| Ducato L2H2 | 3,120 × 1,870 × 1,932 | 1,422 | 1,562 × 1,790 | 1,050 |
+| Ducato L3H2 | 3,705 × 1,870 × 1,932 | 1,422 | 1,562 × 1,790 | 1,115 |
+| Ducato L4H2 | 4,070 × 1,870 × 1,932 | 1,422 | 1,562 × 1,790 | 1,065 |
+| Daily 12 m³ | 3,540 × 1,740 × 1,900 | 1,317 | 1,530 × 1,800 | 1,162 |
+| Daily 16 m³ | 4,680 × 1,740 × 1,900 | 1,317 | 1,530 × 1,800 | 1,024 |
+| Daily 17.5 m³ | 5,125 × 1,740 × 1,900 | 1,317 | 1,530 × 1,800 | — |
+| Daily 19.6 m³ | 5,125 × 1,740 × 2,100 | 1,317 | 1,530 × 2,000 | — |
+| Sprinter L2H2 | 3,272 × 1,787 × 2,009 | 1,350 | 1,555 × 1,846 | 946 |
+| Sprinter L3H2 | 4,410 × 1,787 × 2,009 | 1,350 | 1,555 × 1,846 | 946 |
+| Transit L2H2 | 3,044 × 1,784 × 1,786 | 1,392 | 1,565 × 1,648 | 1,027 |
+| Transit L3H2 | 3,494 × 1,784 × 1,786 | 1,392 | 1,565 × 1,648 | 1,027 |
+| Master L2H2 (until 2024) | 3,030 × 1,765 × 1,894 | 1,380 | 1,580 × 1,820 | 1,206 |
+| Master L3H2 (until 2024) | 3,680 × 1,765 × 1,894 | 1,380 | 1,580 × 1,820 | 1,111 |
+| Crafter medium, high roof | 3,201 × 1,832 × 1,861 | 1,380 | 1,522 × 1,740 | 881 |
+| Crafter long, high roof | 4,051 × 1,832 × 1,861 | 1,380 | 1,522 × 1,740 | 881 |
+| 3.5 t box, tail lift (typical) | 4,200 × 2,100 × 2,200 | — | — | 750 |
+| 3.5 t tarpaulin, 8 pallets (typical) | 4,200 × 2,200 × 2,300 | — | — | 900 |
+| 3.5 t tarpaulin, 10 pallets (typical) | 4,900 × 2,200 × 2,300 | — | — | 900 |
+| 7.5 t box, tail lift (typical) | 6,050 × 2,480 × 2,330 | — | — | 2,140 |
+| 12 t box, tail lift (typical) | 7,200 × 2,440 × 2,400 | — | — | 4,890 |
+
+Published figures; where two sources differ, the smaller one. A dash means not known: the program says so and lets you type it. "Typical" sizes are common bodies, not one model. Check your own vehicle before loading.
+
+</details>
+
 ## Make it yours
 
 **My company**: choose your logo, texts and colour. The preview shows the printed page. The box **Packing list** takes a letterhead and a footer picture as wide as the page, the place written before the date, and the shipper.
@@ -158,6 +216,16 @@ The list takes number, kind, sizes, weights and contents from the packages:
 
 <img src="images/prices.png" alt="Price list of crates" width="100%">
 
+**Themes and colours**: choose one of seven themes from the list at the top right, or make one with the colours of your company. Every theme keeps its texts easy to read.
+
+<img src="images/themes.png" alt="Page Themes and add-ons in the theme Sand, with the colours to choose and an add-on" width="100%">
+
+**Columns of the packing list**: print only the columns you need, in the order you want and with your own titles.
+
+<img src="images/packing-list-columns.png" alt="List of the columns with tick boxes, arrows and a box for another title" width="100%">
+
+**Add-ons**: a file can bring themes, truck sizes, objects, crates, packing list columns or a new language. Make one on a PC and import it on the others. An add-on holds only data, never programs, and you can switch it off or remove it at any time.
+
 ## Try it with the sample files
 
 Every name and figure in these files is invented.
@@ -166,6 +234,7 @@ Every name and figure in these files is invented.
 |---|---|
 | [sample-load-list.xls](examples/sample-load-list.xls) | On the start page press **Load from Excel** and choose it. |
 | [sample-price-list.csv](examples/sample-price-list.csv) | On the start page press **Add from vendor**, then the Excel or CSV choice. |
+| [sample-add-on.poaddon](examples/sample-add-on.poaddon) | On the start page press **Themes and add-ons**, then **Import file…**. Open it with Notepad to see how an add-on is written. |
 | [sample-crate-loading-plan.pdf](examples/sample-crate-loading-plan.pdf) | See what the program prints for a crate. |
 | [sample-truck-loading-plan.pdf](examples/sample-truck-loading-plan.pdf) | See what the program prints for a truck. |
 | [sample-packing-list.pdf](examples/sample-packing-list.pdf) | See the packing list of the first truck of the sample load list. |

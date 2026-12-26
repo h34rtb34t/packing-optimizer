@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.4.1
+
+- Themes. The list at the top right now has **Light**, **Dark**, **Ocean**, **Forest**, **Sand**, **Graphite** and **High contrast**. In **Themes and add-ons** you make a theme with your own colours. A text that could not be read is made lighter or darker by itself.
+- Columns of the packing list. **Choose columns…** in **3 Print and Excel**: leave out the columns you do not need, change their order and their titles, and save them with a name. The usual columns stay as they were.
+- Add-ons. A file with themes, truck sizes, objects, crates, packing list columns or a new language, to import, switch off, remove, or make on one PC and use on another. It holds only data, never programs. Your own objects and crates are never replaced, and an update does not touch the add-ons.
+- 34 more vehicles in the list of truck sizes: vans and small trucks, under headings. Two of them have no load limit: the program says so until you type it.
+- **Wheel arches**: a new field for the width between them. The program names the packages that are too wide to pass, and those against a wall.
+- **Lock** stays lit and reads **Unlock** while the selected package is locked, and every locked package shows a small padlock, in 2D and in 3D.
+- **Delete** beside each line of **Recent shipments**, after a question. A new truck shipment is saved only after a change.
+- Correction: saving the **Settings** page no longer brings the page and the text size of the packing list back to the starting ones.
+
 ## 2.3.2
 
 - Descriptions in the language of the packing list. In **3 Print and Excel**, **Descriptions…** shows each description line of the load list and a box for the text to print in English, French or Spanish. The program does not translate: it remembers what you type, for this shipment and the next ones.
