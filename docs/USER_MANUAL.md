@@ -1,26 +1,48 @@
 # Packing Optimizer — User manual
 
-Version 2.4.1
+Version 2.5.0
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
-Sizes are always in **millimetres**, weights in **kilograms**. The list at the top changes the language: Italian, English, French, Spanish or Arabic. Arabic is read from the right; the drawings stay as they are. Names you typed yourself are not translated.
+Sizes are always in **millimetres**, weights in **kilograms**. The language is chosen in **Tools** (in the full program, at the top): Italian, English, French, Spanish or Arabic. Arabic is read from the right; the drawings stay as they are. Names you typed yourself are not translated.
 
 ## Simple mode (warehouse)
 
-The program opens in simple mode. Four steps:
+The program opens in simple mode. The start page asks **What do you want to load?**
 
-1. **Pieces**: with + and − choose how many pieces to ship.
-2. **Crate**: **Best Fit** (the program chooses it), **From library** or **Made to measure**.
-3. **Check**: drag the pieces in the top view, side view or in 3D. Below: Rotate, Lay down, Flip, Lock, Remove. **Arrange** puts everything in order again.
-4. **Print**: loading plan as PDF.
+- **From Excel list**: the packages are read from your loading list.
+- **New shipment**: choose **Into a crate** (pieces from the library) or **Onto a vehicle** (you type the packages).
+- **Recent shipments**: click a line to open it. The three dots beside it hold **Save file** and **Delete**.
 
-**Lock** keeps the selected piece where it is: it cannot be dragged and **Arrange** does not move it. The piece shows a small padlock, and the button stays lit and reads **Unlock** until you press it again.
+After that there are always the same four steps, shown at the top. Press **Next** to go on, or click a step to go straight to it.
 
-The shipment saves itself when you go to step 3. **ADVANCED** opens the full program, **SIMPLE** goes back.
+| | Crate | Vehicle |
+|---|---|---|
+| **1 What?** | Press + beside each piece you want to load. | Type each package: contents, size, gross weight. |
+| **2 In what?** | **Best Fit**, **From library** or **Made to measure**. | Pick the picture of the vehicle, then its size. |
+| **3 Check** | See the arrangement and correct it by hand. | The same. |
+| **4 Finish** | Print the loading plan as PDF. | Tick what you need, then press **Create**. |
+
+The shipment saves itself. **Start** goes back to the start page, **Tools** opens language, theme, prices, company, updates and folders, **Advanced** opens the full program. What is needed less often is behind **More** at the bottom and **Details** at the top. **Esc** closes what is open at the side.
+
+### Moving the load by hand
+
+The coloured line at the top of **Check** says how things stand: green, everything fits; orange, something to know; red, something to correct.
+
+Drag a package in the drawing from above, in the one from the side, or in **3D**. It works the same way everywhere:
+
+1. Near a wall or another package it goes flush by itself. Hold **Ctrl** to place it freely.
+2. It stops against the side of another package.
+3. If you keep pushing, it climbs on top, but only when the package below may carry others and there is enough height. Otherwise it stays beside it and the line at the top says why.
+4. Dragged outside, it waits beside the load. **Put back** at the bottom brings it in again.
+5. A package with another one on top stays where it is: move the upper one first.
+
+In 3D, drag an empty place to turn the view and use the wheel to zoom.
+
+Click a package to see its buttons: **Rotate**, **Lock**, **Remove** and **More**. **Lock** keeps it where it is: it cannot be dragged and **Arrange** does not move it. It shows a small padlock, and the button reads **Unlock** until you press it again. **Undo** (Ctrl+Z) takes back the last change. **More → Arrange** at the bottom puts everything in order again.
 
 ## My company
 
-It opens by itself at the first start; later from the **My company** button on the start page. Type name, contacts, text at the top, text at the bottom, currency and colour, and choose the logo. On the right you see how the printed page will look.
+It opens by itself at the first start; later from **Tools → My company**. Type name, contacts, text at the top, text at the bottom, currency and colour, and choose the logo. On the right you see how the printed page will look.
 
 These data appear on screen, in the PDF and in the Excel files. Everything is optional: without them the pages stay neutral. **Save company file…** and **Open company file…** carry the same data to another PC.
 
@@ -28,7 +50,7 @@ The box **Packing list** holds what only the packing lists use: a letterhead pic
 
 ## Add from vendor
 
-Brings many objects into the library at once, from the official files downloaded from the vendor's website. It opens from the start page or from the Object Library.
+Brings many objects into the library at once, from the official files downloaded from the vendor's website. It opens from **Tools** or from the Object Library.
 
 1. Type the **vendor name**. You may add a text in front of the codes and a category.
 2. Choose the file:
@@ -44,7 +66,7 @@ An object already in the library keeps its rules (stacking, turning); name, size
 
 ## Crate prices
 
-**Crate prices** (start page or Crate step): type the price of each crate or pallet, without VAT, in the currency of the **My company** page, and press Enter. It is saved at once, with the date. **History** shows the earlier prices. An empty field means "no price".
+**Crate prices** (in **Tools**): type the price of each crate or pallet, without VAT, in the currency of the **My company** page, and press Enter. It is saved at once, with the date. **History** shows the earlier prices. An empty field means "no price".
 
 If the market changes type the **Change %** (5 raises, -3 lowers), press **Work out for all** or **Work out for the ticked ones**, check the new prices and then **Save new prices**.
 
@@ -52,44 +74,54 @@ If the market changes type the **Change %** (5 raises, -3 lowers), press **Work 
 
 Prices stay in the program: they do not appear in PDF and Excel files.
 
-## Shipments with trucks and Excel
+## Shipments with vehicles and Excel
 
 **Starting from the load list**
 
-1. **Load from Excel**. The first time choose the file; then the program remembers it. The file is only read, even while it is open in Excel.
-2. Choose the sheet (the first one is the newest). You see the trucks by colour, the packages, the floor needed and what is missing.
+1. **From Excel list**. The first time choose the file; then the program remembers it. The file is only read, even while it is open in Excel.
+2. Choose the sheet (the newest one is already chosen). You see the vehicles by colour, the packages, the floor needed and what is missing.
 3. **Load this sheet**.
 
-**Starting from nothing**: **New truck shipment**, then **+ Truck** and **+ Package**.
+**Starting from nothing**: **New shipment**, then **Onto a vehicle**.
 
-A new truck shipment is saved after the first change: one opened by mistake and left as it was does not stay in the list. In **Recent shipments**, **Delete** removes a shipment for good, after a question.
+A new shipment is saved after the first change: one opened by mistake and left as it was does not stay in the list.
 
-**1 Packages and trucks**: check the size of each truck. The list has vans, small trucks, large trucks and containers, each under its heading. The figures are usual or published ones: **confirm them with the carrier or on the vehicle**. If the floor is too short the row turns red.
+**1 What?** One line for each package. **Add a package** adds a line. A field that is still needed is coloured, and the line under the title says what is missing. The three dots beside a line open the rest: all the lines of the contents, number, kind, tare, net weight, **Can carry others**, and copy or remove.
 
+**2 In what?** Pick the picture, then the size. The figures are usual or published ones: **confirm them with the carrier or on the vehicle**. If the floor is too short the program says so.
+
+Under **More**:
+
+- **Name**, **Date** and **Hour** of the trip.
+- The sizes, for a vehicle that is not in the list. Type them, give them a name and press **Save size**: they stay under **My sizes** for the next shipments. **Remove size from the list** deletes them; shipments that use them keep their numbers.
 - **Wheel arches**: the width of the floor between them, in mm. Empty when there are none. The program tells you which packages are too wide to pass between them, and which stand against a wall, where the arches may be in the way.
 - **Limit kg**: how much the vehicle may carry. Two sizes, Daily 17.5 and 19.6 m³, have none: type it from the registration document. Until then the program says that it is missing and does not check the weight.
-- Sizes marked **(typical)** are common bodies of small trucks. Their door is not known: the program uses the inside size and says **Door not checked** until you type the door.
+- **Another vehicle**: for a load that needs more than one. Each package can then choose its own in step 1.
 
-For a different truck choose **Custom…** at the end of the list of sizes, type the numbers, give it a name and press **Save size**: it stays in the list for the next shipments. **Remove size from the list** deletes it; trucks that use it keep their numbers.
+Sizes marked **(typical)** are common bodies of small trucks. Their door is not known: the program uses the inside size and says **Door not checked** until you type the door.
 
-**2 Check**: one tab per truck, cab on the left and doors on the right. The outline of the truck (or of the container on its chassis) only helps you to see the direction: it is generic and is not part of the checks. Drag the packages, or press **Arrange**. With a package selected:
+**3 Check.** Cab on the left and doors on the right. The outline of the vehicle only helps you to see the direction: it is generic and is not part of the checks. With more than one vehicle, its button under the drawings shows it. Moving the packages is explained in [Moving the load by hand](#moving-the-load-by-hand). In the menu **More** of a package:
 
-- **Lock**: keeps the package where it is. It shows a small padlock, and the button stays lit and reads **Unlock**.
-- **Can carry others**: only then may the program put others on top. At first no package carries others.
-- **Truck**: moves the package to another truck.
-- **Remove**: leaves it on the ground.
+- **Can carry others**: only then may another package go on top. At first no package carries others.
+- **Move to…**: puts the package on another vehicle.
 
-Orange notices are about doors, wheel arches, balance, a missing load limit and missing weights. If weights are missing, total weight and balance are not certain.
+The orange line is about doors, wheel arches, balance, a missing load limit and missing weights. If weights are missing, total weight and balance are not certain.
 
-**3 Print and Excel**: one PDF per truck, and **Export Excel** writes a new list with the same columns, colours and formulas. It never overwrites a file. The headings are in the language of the program; lists with headings in any of these languages can be loaded.
+**4 Finish.** Tick what you need and press **Create**:
 
-**Packing lists**: **Create packing lists (PDF and Excel)** writes one packing list for each truck that carries packages: "PACKING LIST 1" for the first truck, "2" for the second, and so on. Each one is a PDF and an Excel file with the same content, and the PDF opens by itself.
+- **Loading plan**: one PDF per vehicle.
+- **Packing list**: one for each vehicle, as PDF and Excel (see below).
+- **Excel list**: a new load list with the same columns, colours and formulas. It never overwrites a file. The headings are in the language of the program; lists with headings in any of these languages can be loaded.
 
-1. Press **Packing list data…** and type what the office adds: consignee, final destination, customs code, country of origin, documentary credit, Incoterms, carrier, invoice, delivery details for each truck, and the rows of orders, invoices or delivery notes. An empty field prints "N/A". **Save and close** keeps the data with the shipment.
-2. For a list in English, French or Spanish, press **Descriptions…** and type the text to print for each line (see below).
-3. Choose the **Page**: landscape or portrait. The **Text (pt)** starts at 12 in landscape and 15 in portrait; change it from 8 to 18 when a list must be larger or smaller.
-4. Choose the **Columns**: **Usual**, or a set of your own (see below).
-5. Press **Create packing lists (PDF and Excel)**.
+The files open by themselves, and **Open folder** shows where they are.
+
+**Packing lists**: with **Packing list** ticked, **Create** writes one packing list for each vehicle that carries packages: "PACKING LIST 1" for the first one, "2" for the second, and so on. Each one is a PDF and an Excel file with the same content.
+
+1. Under **For the packing list** type what the office adds: consignee, final destination, carrier, country of origin, Incoterms, invoice number. **All data** opens the rest: customs code, documentary credit, delivery details for each vehicle, and the rows of orders, invoices or delivery notes. An empty field prints "N/A". The data stay with the shipment.
+2. For a list in English, French or Spanish, press **Descriptions** and type the text to print for each line (see below).
+3. Under **More** choose the **Page**: landscape or portrait. The **Text (pt)** starts at 12 in landscape and 15 in portrait; change it from 8 to 18 when a list must be larger or smaller.
+4. There you also choose the **Columns**: **Usual**, or a set of your own (see below).
+5. Press **Create**.
 
 What the list takes from the packages:
 
@@ -101,7 +133,7 @@ What the list takes from the packages:
 
 The words of the packing list follow the language of the program in English, Italian, French and Spanish. With Arabic the packing list is in English.
 
-**Columns of the packing list**: **Choose columns…** shows the columns of the list.
+**Columns of the packing list**: **More → Choose columns…** shows the columns of the list.
 
 1. Untick the columns not to print. The descriptions always stay, and at least four columns must remain.
 2. Move a column with the arrows: the first line is the first column on the left.
@@ -110,7 +142,7 @@ The words of the packing list follow the language of the program in English, Ita
 
 Without the column **Tag no.** the tags are printed in brackets after the description. The column with the value stays last. The usual columns cannot be changed, so you can always go back to them.
 
-**Descriptions in the language of the list**: the program does not translate. **Descriptions…** shows each description line of the load list once, and beside it a box for the text to print on the packing list in English, French or Spanish.
+**Descriptions in the language of the list**: the program does not translate. **Descriptions** shows each description line of the load list once, and beside it a box for the text to print on the packing list in English, French or Spanish.
 
 1. Type the text beside the lines you want, and press **Save and close**.
 2. From then on such a line prints with your text, in this shipment and in every later one. Capitals, accents and spacing do not matter; the quantity and the tags are not part of the line.
@@ -121,19 +153,19 @@ Without the column **Tag no.** the tags are printed in brackets after the descri
 
 With the program in Italian the list prints the descriptions as written. The texts stay in a file on this PC. **Export glossary…** writes a copy to carry to another PC. **Import glossary…** takes the lines of a copy: it adds what is missing and never replaces a text typed here.
 
-**Packages collected from another place**: when the load list marks packages with the colour of a pickup place, the packing list prints them after the others, under a title with the name of the place ("LOADING IN: …"). To keep one table in the order of the truck, untick **Packages collected from another place under a title with the name of the place** in **Packing list data…**.
+**Packages collected from another place**: when the load list marks packages with the colour of a pickup place, the packing list prints them after the others, under a title with the name of the place ("LOADING IN: …"). To keep one table in the order of the truck, untick **Packages collected from another place under a title with the name of the place** in **All data**.
 
-**Copy with prices**: in **Packing list data…**, type the **Value of the goods** of a truck beside its delivery details, such as 12500.00 or 12.500,00. The program then writes a second packing list for that truck, "… (with prices)". It has one more column, **Value**, left empty beside each package, and the value of the list in the row "TOTAL PL1:" under the total. The currency is the one of **My company**. A value that cannot be read is reported, and no copy is made.
+**Copy with prices**: in **All data**, type the **Value of the goods** of a truck beside its delivery details, such as 12500.00 or 12.500,00. The program then writes a second packing list for that truck, "… (with prices)". It has one more column, **Value**, left empty beside each package, and the value of the list in the row "TOTAL PL1:" under the total. The currency is the one of **My company**. A value that cannot be read is reported, and no copy is made.
 
 If the sheet changes in Excel after loading, a notice shows the differences: the update takes them and leaves the packages where they are.
 
-**Files and folders** (start page): load list, output folder, second copy of the backups (network or USB), update folder.
+**Files and folders** (in **Tools**): load list, output folder, second copy of the backups (network or USB), update folder.
 
-**Save file** / **Open from file…**: carries a shipment to another PC. **Create problem report** prepares a zip file to attach to an e-mail; it also contains the open shipment.
+**Save file** (three dots beside a recent shipment) and **Tools → Open from file…** carry a shipment to another PC. **Tools → Create problem report** prepares a zip file to attach to an e-mail; it also contains the open shipment.
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.4.1.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.5.0.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 
@@ -209,7 +241,7 @@ At first there is no password. To set one:
 1. Open **Settings**, box **Settings password**.
 2. Type the password twice (at least 4 characters) and press **Set password**.
 
-From then on the program asks for it every time you open **Settings**, or **Files and folders** on the start screen. You change or remove it in the same box.
+From then on the program asks for it every time you open **Settings**, or **Files and folders** in **Tools**. You change or remove it in the same box.
 
 The password prevents changes made by mistake; it does not stop somebody who knows how to open the files of the program.
 
@@ -217,9 +249,9 @@ The password prevents changes made by mistake; it does not stop somebody who kno
 
 ### Themes and colours
 
-Choose the theme from the list at the top right: **Light**, **Dark**, **Ocean**, **Forest**, **Sand**, **Graphite** or **High contrast**. The colours change at once and the choice is kept.
+Choose the theme in **Tools** (in the full program, from the list at the top right): **Light**, **Dark**, **Ocean**, **Forest**, **Sand**, **Graphite** or **High contrast**. The colours change at once and the choice is kept.
 
-For colours of your own, press **Themes and add-ons** on the start page:
+For colours of your own, press **Tools → Themes and add-ons**:
 
 1. Choose the theme to start from.
 2. Under **My colours** choose background, panels, text, side strip and main buttons: click a sample or type the six digits of a colour, such as 1F5FA8. The program shows them while you choose.
@@ -241,7 +273,7 @@ An add-on is a file, `.poaddon`, that adds things to the program: themes, truck 
 
 At start the program looks for a new version and tells you; it installs nothing by itself. You can switch this off in **Settings**.
 
-1. In **Settings**, box **Updates**, press **Check for updates**. If there is a new version, the program asks you to confirm.
+1. Press **Tools → Check for updates** (in the full program: **Settings**, box **Updates**). If there is a new version, the program asks you to confirm.
 2. If you confirm, it makes a backup, downloads the installer, checks its signature, closes, updates itself and opens again.
 3. If there are only new objects for the library, it shows them for review: no new installation is needed.
 

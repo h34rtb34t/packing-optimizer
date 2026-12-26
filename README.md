@@ -10,10 +10,11 @@
 
 <p align="center">
   <a href="#install">Install</a> ·
+  <a href="#start">Start</a> ·
   <a href="#pack-a-crate-in-four-steps">Pack a crate</a> ·
   <a href="#load-a-truck-from-an-excel-list">Load a truck</a> ·
   <a href="#load-a-van">Load a van</a> ·
-  <a href="#5-create-the-packing-lists">Packing lists</a> ·
+  <a href="#packing-lists">Packing lists</a> ·
   <a href="#try-it-with-the-sample-files">Sample files</a> ·
   <a href="docs/USER_MANUAL.md">Manual</a> ·
   <a href="docs/MANUALE_UTENTE.md">Manuale in italiano</a>
@@ -27,6 +28,8 @@
 |---|---|
 | **Crates and pallets** | Finds the smallest crate that holds everything, or the cheapest one once you have entered your prices. |
 | **Vans, trucks and containers** | Arranges the packages of a whole shipment, vehicle by vehicle, and shows weight, balance and free floor. 39 usual sizes to choose from, and your own. |
+| **Four steps** | What? – In what? – Check – Finish. One main button in each step, for a crate as for a vehicle. |
+| **Move by hand** | Drag a piece in the drawings or in 3D. It goes flush with walls and neighbours, stops against them, and climbs on top only where that is allowed. |
 | **Checks while you work** | Overlaps, support, weight, doors and balance are checked every time you move a piece. |
 | **Excel in, Excel out** | Reads a load list from Excel and writes a new one with the same columns and colours. |
 | **Packing lists** | One packing list for each truck, as PDF and as Excel, with consignee, customs code, Incoterms, orders and invoices. Your own descriptions in the language of the list, and a copy with prices. |
@@ -38,7 +41,7 @@
 
 ### In five languages
 
-Choose the language from the list at the top. Arabic is read from the right; the drawings stay as they are.
+Choose the language in **Tools**. Arabic is read from the right; the drawings stay as they are.
 
 <img src="images/languages.png" alt="The list of pieces in French and the crate check in Arabic" width="100%">
 
@@ -47,34 +50,48 @@ Choose the language from the list at the top. Arabic is read from the right; the
 1. **[Download the latest version](https://github.com/h34rtb34t/packing-optimizer/releases/latest)**: under *Assets*, take the file `PackingOptimizer_Setup_v….exe`.
 2. Double-click it. No administrator rights are needed.
 3. Windows may show **Windows protected your PC**, because the installer has no paid certificate. Choose **More info**, then **Run anyway**.
-4. At the first start, enter your company data or skip the page. You can change it later with **My company**.
+4. At the first start, enter your company data or skip the page. You can change it later with **Tools → My company**.
 
 > [!NOTE]
 > On a company PC the IT department may allow only approved programs. If Windows offers no **Run anyway**, ask them.
+
+## Start
+
+The start page asks what you want to load. Choose **From Excel list** if you have a load list, or **New shipment** to type it. Your last shipments are below: click one to go on with it.
+
+<img src="images/start.png" alt="Start page with the choices From Excel list and New shipment, and three recent shipments" width="100%">
+
+A new shipment goes into a crate or onto a vehicle:
+
+<img src="images/crate-or-vehicle.png" alt="The two choices Into a crate and Onto a vehicle" width="100%">
+
+After that there are always the same four steps, shown at the top: **What? – In what? – Check – Finish**. **Next** goes on, a click on a step goes straight to it. What is needed less often is behind **More**, **Details** and **Tools**.
 
 ## Pack a crate in four steps
 
 **Example:** two pumps with motors, seven valves, spare parts and small boxes. 19 pieces, 579 kg.
 
-### 1. Choose the pieces
+### 1. What?
 
 Search by code or name and press **+** for each piece to ship.
 
 <img src="images/pieces.png" alt="List of valves with codes, sizes, weights and plus and minus buttons" width="100%">
 
-### 2. Choose the crate
+### 2. In what?
 
 **Best Fit** lets the program choose. You can also take a crate **From library**, or type the inside sizes with **Made to measure**.
 
-### 3. Check the arrangement
+### 3. Check
 
-The program chose a wooden crate of 1500 × 1200 × 1200 mm and arranged all 19 pieces. Drag a piece to move it, or select it to turn it, lay it down or lock it. **Arrange** puts everything in order again.
+The program chose a wooden crate of 1500 × 1200 × 1200 mm and arranged all 19 pieces. The line at the top says how things stand: green, everything fits; orange, something to know; red, something to correct.
 
-<img src="images/check-crate.png" alt="Crate seen from above and from the front, with the message Layout is correct" width="100%">
+<img src="images/check-crate.png" alt="Crate seen from above and from the front, with the message Everything fits and the buttons Rotate, Lock, Remove and More beside the chosen piece" width="100%">
 
-### 4. Print the loading plan
+Click a piece to turn, lock or remove it. To move it, see [Move the load by hand](#move-the-load-by-hand). **More → Arrange** puts everything in order again.
 
-The PDF lists the pieces, the loading order, the position of each piece and the centre of gravity, with drawings from every side.
+### 4. Finish
+
+Press **Print**. The PDF lists the pieces, the loading order, the position of each piece and the centre of gravity, with drawings from every side.
 
 <img src="images/crate-plan.png" alt="Three pages of a loading plan: lists, top and front view, side and overall view" width="100%">
 
@@ -90,45 +107,58 @@ Each colour in the list is one vehicle. Every row has the package, its sizes and
 
 ### 2. Load it
 
-Press **Load from Excel**, choose the file and the sheet. You see at once how many packages each vehicle carries, how much floor they need and what is missing. Your file is only read, never changed.
+Press **From Excel list**, choose the file and the sheet. You see at once how many packages each vehicle carries, how much floor they need and what is missing. Your file is only read, never changed.
 
 <img src="images/excel-import.png" alt="The sheet read by the program: one truck and one container" width="100%">
 
 ### 3. Check every vehicle
 
-Cab on the left, doors on the right. In this example the truck carries 8,980 kg of the 24,000 allowed, the weight is balanced 55 % to 45 %, and 1.42 m of floor stay free.
+Cab on the left, doors on the right. In this example the truck carries 8,980 kg of the 24,000 allowed. The buttons below the drawing change from one vehicle to the other.
 
 <img src="images/truck-check.png" alt="Truck seen from above and from the side with nine packages" width="100%">
 
-The same load in 3D:
+#### Move the load by hand
+
+Drag a package in the drawing from above, in the one from the side, or in **3D**. It works the same way everywhere:
+
+- Near a wall or another package it goes flush by itself. Hold **Ctrl** to place it freely.
+- It stops against the side of another package. Keep pushing and it climbs on top, if the one below may carry it and there is enough height. Otherwise the program says why.
+- Dragged outside, it waits beside the load until you put it back.
+- A package with another one on top stays where it is: move the upper one first.
+
+In 3D, drag an empty place to turn the view and use the wheel to zoom.
 
 <img src="images/truck-3d.png" alt="Truck load in 3D" width="100%">
 
-### 4. Print, or export to Excel
+### 4. Finish
 
-One loading plan for each vehicle, with the packages in the order in which they are loaded.
+Tick what you need and press **Create**: a loading plan for each vehicle, the packing lists, and the Excel list with the changes you made.
+
+<img src="images/truck-finish.png" alt="Last step with the choices Loading plan, Packing list and Excel list, two vehicles and the message PDFs saved" width="100%">
+
+The loading plan shows the packages in the order in which they are loaded:
 
 <p align="center"><img src="images/truck-plan.png" alt="Printed truck loading plan" width="70%"></p>
 
 > [!NOTE]
 > The list has 39 sizes: vans, small trucks, large trucks and containers. The figures are usual or published ones; names of vehicles only say which size it is. Confirm the real sizes with the carrier.
 
-### 5. Create the packing lists
+### Packing lists
 
 One packing list for each truck: "PACKING LIST 1" for the first, "2" for the second. Each one is a PDF and an Excel file with the same content.
 
-1. Press **Packing list data…** and type what the office adds: consignee, final destination, customs code, country of origin, Incoterms, carrier, invoice, delivery details, and the rows of orders and invoices. An empty field prints "N/A". The data stay with the shipment. For a copy with prices, type the **Value of the goods** of the truck beside its delivery details.
+1. In **4 Finish**, tick **Packing list**. Type there what the office adds: consignee, destination, carrier, country of origin, Incoterms and invoice. **All data** opens the rest: customs code, delivery details, and the rows of orders and invoices. An empty field prints "N/A". The data stay with the shipment. For a copy with prices, type the **Value of the goods** of the truck beside its delivery details.
 
 <img src="images/packing-list-data.png" alt="Form with the data of the packing lists: consignee, final destination, customs code, Incoterms, carrier, invoice and delivery details" width="100%">
 
-2. When the load list is written in another language than the packing list, press **Descriptions…**. Each description line is shown once: type beside it the text to print, and press **Save and close**. The program does not translate. It remembers what you type, for this shipment and for the next ones; a line left empty prints as written. For a line that is nearly one you saved before, for example the same machine with another model number, the saved text is offered under the box as **Similar, to check**: press **Use** and correct it. If you empty a box by mistake, its text is shown under it as **Saved in the glossary** and **Use** puts it back; **Close without saving** leaves everything as it was.
+2. When the load list is written in another language than the packing list, press **Descriptions**. Each description line is shown once: type beside it the text to print, and press **Save and close**. The program does not translate. It remembers what you type, for this shipment and for the next ones; a line left empty prints as written. For a line that is nearly one you saved before, for example the same machine with another model number, the saved text is offered under the box as **Similar, to check**: press **Use** and correct it. If you empty a box by mistake, its text is shown under it as **Saved in the glossary** and **Use** puts it back; **Close without saving** leaves everything as it was.
 
 <img src="images/packing-list-descriptions.png" alt="Descriptions panel: on the left the lines as written in the load list, on the right the text typed for the packing list; under one emptied box its saved text is offered again, under another empty box a similar saved text, each with the button Use; at the top the buttons Import glossary, Export glossary, Close without saving, Save and close" width="100%">
 
-3. Choose the **Page**, landscape or portrait, and the **Text (pt)** size.
-4. Press **Create packing lists (PDF and Excel)**.
+3. Under **More** you choose the page, landscape or portrait, the text size and the columns.
+4. Press **Create**.
 
-<img src="images/packing-list-print.png" alt="Step 3 with the buttons for loading plans, Excel and packing lists" width="100%">
+<img src="images/packing-list-print.png" alt="Step Finish with Loading plan and Packing list ticked, the data for the packing list and the message with the files saved" width="100%">
 
 The list takes number, kind, sizes, weights and contents from the packages:
 
@@ -149,12 +179,15 @@ The list takes number, kind, sizes, weights and contents from the packages:
 
 **Example:** four packages, 800 kg, in a large van. No Excel list is needed.
 
-1. Press **New truck shipment** and choose the vehicle under **Size**. The list has vans, small trucks, large trucks and containers.
+1. Press **New shipment**, then **Onto a vehicle**. Type the packages, one on each line: contents, sizes and weight. A field that is still needed is coloured.
 
-<img src="images/van-size.png" alt="A van chosen from the list of sizes, with its inside size, door, wheel arches and load limit, and four packages" width="100%">
+<img src="images/van-packages.png" alt="List of four packages with contents, length, width, height and gross weight" width="100%">
 
-2. Type the packages and press **Next**. The program arranges them. It names the packages that are too wide to pass between the wheel arches, and those that stand against a wall, where the arches may be in the way.
-3. Drag a package where you want it and press **Lock** to keep it there. The button stays lit and the package shows a small padlock.
+2. In **In what?** click the picture of the vehicle, then its size. The program says at once if the floor is too short for the load.
+
+<img src="images/van-size.png" alt="Pictures of van, small truck, large truck and container, and the sizes of vans below them" width="100%">
+
+3. In **Check** the program has arranged the packages. It names those that are too wide to pass between the wheel arches, and those that stand against a wall, where the arches may be in the way. Drag a package where you want it and press **Lock** to keep it there: the package shows a small padlock.
 
 <img src="images/van-check.png" alt="Van seen from above and from the side: one package is locked and shows a padlock, the button Unlock is lit" width="100%">
 
@@ -204,6 +237,8 @@ Published figures; where two sources differ, the smaller one. A dash means not k
 
 ## Make it yours
 
+All of this is behind **Tools**, at the top right.
+
 **My company**: choose your logo, texts and colour. The preview shows the printed page. The box **Packing list** takes a letterhead and a footer picture as wide as the page, the place written before the date, and the shipper.
 
 <img src="images/company.png" alt="Company page with logo, texts, colour and a preview of the printed page" width="100%">
@@ -216,7 +251,7 @@ Published figures; where two sources differ, the smaller one. A dash means not k
 
 <img src="images/prices.png" alt="Price list of crates" width="100%">
 
-**Themes and colours**: choose one of seven themes from the list at the top right, or make one with the colours of your company. Every theme keeps its texts easy to read.
+**Themes and colours**: choose one of seven themes, or make one with the colours of your company. Every theme keeps its texts easy to read.
 
 <img src="images/themes.png" alt="Page Themes and add-ons in the theme Sand, with the colours to choose and an add-on" width="100%">
 
@@ -232,9 +267,9 @@ Every name and figure in these files is invented.
 
 | File | What to do with it |
 |---|---|
-| [sample-load-list.xls](examples/sample-load-list.xls) | On the start page press **Load from Excel** and choose it. |
-| [sample-price-list.csv](examples/sample-price-list.csv) | On the start page press **Add from vendor**, then the Excel or CSV choice. |
-| [sample-add-on.poaddon](examples/sample-add-on.poaddon) | On the start page press **Themes and add-ons**, then **Import file…**. Open it with Notepad to see how an add-on is written. |
+| [sample-load-list.xls](examples/sample-load-list.xls) | On the start page press **From Excel list** and choose it. |
+| [sample-price-list.csv](examples/sample-price-list.csv) | Press **Tools → Add from vendor**, then the Excel or CSV choice. |
+| [sample-add-on.poaddon](examples/sample-add-on.poaddon) | Press **Tools → Themes and add-ons**, then **Import file…**. Open it with Notepad to see how an add-on is written. |
 | [sample-crate-loading-plan.pdf](examples/sample-crate-loading-plan.pdf) | See what the program prints for a crate. |
 | [sample-truck-loading-plan.pdf](examples/sample-truck-loading-plan.pdf) | See what the program prints for a truck. |
 | [sample-packing-list.pdf](examples/sample-packing-list.pdf) | See the packing list of the first truck of the sample load list. |
@@ -244,7 +279,7 @@ To save a file, open it here and press **Download raw file**.
 
 ## Updates
 
-The program looks here for a new version when it starts and tells you. It installs one only when you confirm, and only if the file carries the signature of the publisher. Your data are kept. You can switch the check off in **Settings**.
+The program looks here for a new version when it starts and tells you. It installs one only when you confirm, and only if the file carries the signature of the publisher. Your data are kept. To look at once, press **Tools → Check for updates**. You can switch the check at the start off in **Advanced**, page **Settings**.
 
 ## Your data
 
@@ -254,7 +289,7 @@ Shipments, prices and company data stay on your PC, in `%LOCALAPPDATA%\PackingOp
 
 The glossary is the list of your description lines with the text you chose to print for each of them on the packing list.
 
-- **It starts empty.** The program comes without any description text and does not translate. You fill the glossary as you work, in **Descriptions…**.
+- **It starts empty.** The program comes without any description text and does not translate. You fill the glossary as you work, in **Descriptions**.
 - **It is yours and it stays on your PC**, in the file `%LOCALAPPDATA%\PackingOptimizer\data\glossary.json`. It is not sent anywhere.
 - **An update never replaces it or empties it.** It also stays when you uninstall the program.
 - **A copy is one file.** **Export glossary…** writes it, for a backup or for another PC; **Import glossary…** adds the lines of a copy and never replaces a text typed on that PC.

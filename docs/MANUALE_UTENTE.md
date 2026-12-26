@@ -1,26 +1,48 @@
 # Packing Optimizer — Manuale utente
 
-Versione 2.4.1
+Versione 2.5.0
 
 Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
-Misure sempre in **millimetri**, pesi in **chilogrammi**. L'elenco in alto cambia la lingua: italiano, inglese, francese, spagnolo o arabo. L'arabo si legge da destra; i disegni restano come sono. I nomi scritti da te non vengono tradotti.
+Misure sempre in **millimetri**, pesi in **chilogrammi**. La lingua si sceglie in **Strumenti** (nel programma completo, in alto): italiano, inglese, francese, spagnolo o arabo. L'arabo si legge da destra; i disegni restano come sono. I nomi scritti da te non vengono tradotti.
 
 ## Modo semplice (magazzino)
 
-Il programma si apre in modo semplice. Quattro passi:
+Il programma si apre in modo semplice. La pagina iniziale chiede **Che cosa vuoi caricare?**
 
-1. **Colli**: con + e − si sceglie quanti pezzi spedire.
-2. **Cassa**: **Best Fit** (la sceglie il programma), **Dalla libreria** o **Su misura**.
-3. **Controlla**: si trascinano i pezzi nella vista dall'alto, di lato o in 3D. Sotto: Gira, Corica, Capovolgi, Blocca, Togli. **Sistema tu** rimette tutto in ordine.
-4. **Stampa**: piano di carico in PDF.
+- **Da lista Excel**: i colli vengono letti dalla tua lista di carico.
+- **Nuova spedizione**: scegli **In una cassa** (pezzi dalla libreria) o **Su un mezzo** (scrivi tu i colli).
+- **Spedizioni recenti**: clicca una riga per aprirla. Nei tre puntini accanto ci sono **Salva file** ed **Elimina**.
 
-**Blocca** tiene fermo il pezzo selezionato: non si trascina e **Sistema tu** non lo sposta. Sul pezzo compare un piccolo lucchetto, e il pulsante resta acceso con la scritta **Sblocca** finché non lo premi di nuovo.
+Poi i passi sono sempre gli stessi quattro, scritti in alto. Premi **Continua** per andare avanti, oppure clicca un passo per andarci subito.
 
-La spedizione si salva da sola passando al passo 3. **AVANZATE** apre il programma completo, **SEMPLICE** torna indietro.
+| | Cassa | Mezzo |
+|---|---|---|
+| **1 Che cosa?** | Premi + accanto a ogni pezzo da caricare. | Scrivi ogni collo: contenuto, misure, peso lordo. |
+| **2 In che cosa?** | **Best Fit**, **Dalla libreria** o **Su misura**. | Scegli la figura del mezzo, poi la misura. |
+| **3 Controlla** | Guarda la disposizione e correggila a mano. | Lo stesso. |
+| **4 Fine** | Stampa il piano di carico in PDF. | Spunta quello che ti serve, poi premi **Crea**. |
+
+La spedizione si salva da sola. **Inizio** torna alla pagina iniziale, **Strumenti** apre lingua, tema, prezzi, azienda, aggiornamenti e cartelle, **Avanzate** apre il programma completo. Quello che serve meno spesso è dietro **Altro** in basso e **Dettagli** in alto. **Esc** chiude ciò che è aperto di lato.
+
+### Spostare il carico a mano
+
+La riga colorata in alto in **Controlla** dice come stanno le cose: verde, ci sta tutto; arancione, c'è qualcosa da sapere; rossa, c'è qualcosa da correggere.
+
+Trascina un collo nel disegno dall'alto, in quello di lato o in **3D**. Funziona ovunque allo stesso modo:
+
+1. Vicino a una parete o a un altro collo si accosta da solo. Tieni premuto **Ctrl** per metterlo dove vuoi.
+2. Si ferma contro il fianco di un altro collo.
+3. Se continui a spingere sale sopra, ma solo se il collo sotto regge altri colli e c'è abbastanza altezza. Altrimenti resta di fianco e la riga in alto dice perché.
+4. Trascinato fuori, aspetta accanto al carico. **Rimetti** in basso lo riporta dentro.
+5. Un collo con un altro sopra resta dov'è: sposta prima quello sopra.
+
+In 3D trascina un punto vuoto per girare la vista e usa la rotella per lo zoom.
+
+Clicca un collo per vedere i suoi pulsanti: **Gira**, **Blocca**, **Togli** e **Altro**. **Blocca** lo tiene fermo: non si trascina e **Sistema tu** non lo sposta. Compare un piccolo lucchetto, e il pulsante dice **Sblocca** finché non lo premi di nuovo. **Annulla** (Ctrl+Z) toglie l'ultima modifica. **Altro → Sistema tu** in basso rimette tutto in ordine.
 
 ## La mia azienda
 
-Si apre da sola al primo avvio; poi dal pulsante **La mia azienda** nella pagina iniziale. Scrivi nome, contatti, testo in alto, testo in fondo, valuta e colore, e scegli il logo. A destra vedi come verrà la pagina stampata.
+Si apre da sola al primo avvio; poi da **Strumenti → La mia azienda**. Scrivi nome, contatti, testo in alto, testo in fondo, valuta e colore, e scegli il logo. A destra vedi come verrà la pagina stampata.
 
 Questi dati compaiono sullo schermo, nei PDF e negli Excel. Tutto è facoltativo: senza dati le pagine restano neutre. **Salva file azienda…** e **Apri file azienda…** portano gli stessi dati su un altro PC.
 
@@ -28,7 +50,7 @@ Il riquadro **Packing list** contiene ciò che serve solo ai packing list: un'im
 
 ## Aggiungi dal fornitore
 
-Porta in libreria molti oggetti insieme, dai file ufficiali scaricati dal sito del fornitore. Si apre dalla pagina iniziale o dalla Libreria Oggetti.
+Porta in libreria molti oggetti insieme, dai file ufficiali scaricati dal sito del fornitore. Si apre da **Strumenti** o dalla Libreria Oggetti.
 
 1. Scrivi il **nome del fornitore**. Puoi aggiungere un testo davanti ai codici e una categoria.
 2. Scegli il file:
@@ -44,7 +66,7 @@ Un oggetto già in libreria mantiene le sue regole (appoggio, rotazione); cambia
 
 ## Prezzi delle casse
 
-**Prezzi casse** (pagina iniziale o passo Cassa): scrivi il prezzo di ogni cassa o pallet, senza IVA, nella valuta della pagina **La mia azienda**, e premi Invio. È già salvato, con la data. **Storico** mostra i prezzi precedenti. Un campo vuoto vuol dire "senza prezzo".
+**Prezzi casse** (in **Strumenti**): scrivi il prezzo di ogni cassa o pallet, senza IVA, nella valuta della pagina **La mia azienda**, e premi Invio. È già salvato, con la data. **Storico** mostra i prezzi precedenti. Un campo vuoto vuol dire "senza prezzo".
 
 Se cambia il mercato scrivi la **Variazione %** (5 aumenta, -3 ribassa), premi **Calcola su tutte** o **Calcola sulle spuntate**, controlla i prezzi nuovi e poi **Salva nuovi prezzi**.
 
@@ -52,44 +74,54 @@ Se cambia il mercato scrivi la **Variazione %** (5 aumenta, -3 ribassa), premi *
 
 I prezzi restano nel programma: non compaiono nei PDF e nei file Excel.
 
-## Spedizioni con camion ed Excel
+## Spedizioni con mezzi ed Excel
 
 **Partire dalla lista di carico**
 
-1. **Carica da Excel**. La prima volta scegli il file; poi il programma lo ricorda. Il file viene solo letto, anche se è aperto in Excel.
-2. Scegli il foglio (il primo è il più recente). Vedi i camion per colore, i colli, il pianale necessario e cosa manca.
+1. **Da lista Excel**. La prima volta scegli il file; poi il programma lo ricorda. Il file viene solo letto, anche se è aperto in Excel.
+2. Scegli il foglio (il più recente è già scelto). Vedi i mezzi per colore, i colli, il pianale necessario e cosa manca.
 3. **Carica questo foglio**.
 
-**Partire da zero**: **Nuova spedizione camion**, poi **+ Camion** e **+ Collo**.
+**Partire da zero**: **Nuova spedizione**, poi **Su un mezzo**.
 
-Una spedizione camion nuova si salva dopo la prima modifica: se la apri per sbaglio e la lasci com'è, non resta nell'elenco. In **Spedizioni recenti**, **Elimina** cancella una spedizione per sempre, dopo una domanda.
+Una spedizione nuova si salva dopo la prima modifica: se la apri per sbaglio e la lasci com'è, non resta nell'elenco.
 
-**1 Colli e camion**: controlla la misura di ogni camion. L'elenco ha furgoni, camion piccoli, camion grandi e container, ognuno sotto il suo titolo. Le cifre sono usuali o pubblicate: **vanno confermate con il trasportatore o sul mezzo**. Se il pianale non basta la riga diventa rossa.
+**1 Che cosa?** Una riga per ogni collo. **Aggiungi un collo** aggiunge una riga. Un campo che serve ancora è colorato, e la riga sotto il titolo dice che cosa manca. I tre puntini accanto a una riga aprono il resto: tutte le righe del contenuto, numero, tipo, tara, peso netto, **Regge altri colli**, e copia o togli.
 
+**2 In che cosa?** Scegli la figura, poi la misura. Le cifre sono usuali o pubblicate: **vanno confermate con il trasportatore o sul mezzo**. Se il pianale non basta il programma lo dice.
+
+In **Altro**:
+
+- **Nome**, **Data** e **Ora** del viaggio.
+- Le misure, per un mezzo che non è nell'elenco. Scrivile, dai un nome e premi **Salva misura**: restano sotto **Le mie misure** per le prossime spedizioni. **Togli misura dall'elenco** le elimina; le spedizioni che le usano tengono i loro numeri.
 - **Passaruota**: la larghezza del pianale tra i passaruota, in mm. Vuoto se non ci sono. Il programma dice quali colli sono troppo larghi per passarci e quali stanno contro una parete, dove i passaruota possono dare fastidio.
 - **Portata kg**: quanto può portare il mezzo. Due misure, Daily 17,5 e 19,6 m³, non ce l'hanno: scrivila dal libretto. Fino ad allora il programma dice che manca e non controlla il peso.
-- Le misure segnate **(tipica)** o **(tipico)** sono allestimenti comuni dei camion piccoli. La porta non è nota: il programma usa la misura interna e scrive **Porta non verificata** finché non scrivi la porta.
+- **Un altro mezzo**: quando uno solo non basta. Ogni collo può allora scegliere il suo nel passo 1.
 
-Per un camion diverso scegli **Personalizzata…** in fondo all'elenco delle misure, scrivi i numeri, dai un nome e premi **Salva misura**: resta nell'elenco per le prossime spedizioni. **Togli misura dall'elenco** la elimina; i camion che la usano tengono i loro numeri.
+Le misure segnate **(tipica)** o **(tipico)** sono allestimenti comuni dei camion piccoli. La porta non è nota: il programma usa la misura interna e scrive **Porta non verificata** finché non scrivi la porta.
 
-**2 Controlla**: una scheda per camion, cabina a sinistra e porte a destra. La sagoma del camion (o del container sul suo telaio) attorno al carico serve solo a orientarsi: è generica e non entra nei controlli. Trascina i colli, oppure **Sistema tu**. Con un collo selezionato:
+**3 Controlla.** Cabina a sinistra e porte a destra. La sagoma del mezzo serve solo a orientarsi: è generica e non entra nei controlli. Con più mezzi, il pulsante di ognuno sotto i disegni lo mostra. Come si spostano i colli è spiegato in [Spostare il carico a mano](#spostare-il-carico-a-mano). Nel menu **Altro** di un collo:
 
-- **Blocca**: tiene fermo il collo. Compare un piccolo lucchetto, e il pulsante resta acceso con la scritta **Sblocca**.
-- **Regge altri colli**: solo così il programma può metterne altri sopra. All'inizio nessun collo ne regge altri.
-- **Camion**: sposta il collo su un altro camion.
-- **Togli**: lo lascia a terra.
+- **Regge altri colli**: solo così un altro collo può andare sopra. All'inizio nessun collo ne regge altri.
+- **Sposta su…**: mette il collo su un altro mezzo.
 
-Gli avvisi arancioni riguardano porte, passaruota, equilibrio, portata mancante e pesi mancanti. Se mancano pesi, peso totale ed equilibrio non sono sicuri.
+La riga arancione riguarda porte, passaruota, equilibrio, portata mancante e pesi mancanti. Se mancano pesi, peso totale ed equilibrio non sono sicuri.
 
-**3 Stampa ed Excel**: un PDF per camion, e **Esporta Excel** scrive una lista nuova con le stesse colonne, colori e formule. Non sovrascrive mai un file. I titoli delle colonne sono nella lingua del programma; si caricano liste con titoli in una qualsiasi di queste lingue.
+**4 Fine.** Spunta quello che ti serve e premi **Crea**:
 
-**Packing list**: **Crea packing list (PDF ed Excel)** scrive un packing list per ogni camion che porta colli: "PACKING LIST 1" per il primo camion, "2" per il secondo, e così via. Ognuno è un PDF e un file Excel con lo stesso contenuto, e il PDF si apre da solo.
+- **Piano di carico**: un PDF per mezzo.
+- **Packing list**: una per ogni mezzo, in PDF ed Excel (vedi sotto).
+- **Lista Excel**: una lista di carico nuova con le stesse colonne, colori e formule. Non sovrascrive mai un file. I titoli delle colonne sono nella lingua del programma; si caricano liste con titoli in una qualsiasi di queste lingue.
 
-1. Premi **Dati del packing list…** e scrivi ciò che aggiunge l'ufficio: destinatario, destinazione finale, codice doganale, paese di origine, credito documentario, resa (Incoterms), trasportatore, fattura, dettagli di consegna per ogni camion, e le righe di ordini, fatture o DDT. Un campo vuoto è stampato "N/A". **Salva e chiudi** tiene i dati con la spedizione.
-2. Per una lista in inglese, francese o spagnolo, premi **Descrizioni…** e scrivi il testo da stampare per ogni riga (vedi sotto).
-3. Scegli la **Pagina**: orizzontale o verticale. Il **Testo (pt)** parte da 12 in orizzontale e da 15 in verticale; cambialo da 8 a 18 quando una lista deve essere più grande o più piccola.
-4. Scegli le **Colonne**: **Solite**, oppure una serie tua (vedi sotto).
-5. Premi **Crea packing list (PDF ed Excel)**.
+I file si aprono da soli, e **Apri cartella** mostra dove sono.
+
+**Packing list**: con **Packing list** spuntato, **Crea** scrive un packing list per ogni mezzo che porta colli: "PACKING LIST 1" per il primo, "2" per il secondo, e così via. Ognuno è un PDF e un file Excel con lo stesso contenuto.
+
+1. Sotto **Per la packing list** scrivi ciò che aggiunge l'ufficio: destinatario, destinazione finale, trasportatore, paese di origine, resa (Incoterms), numero fattura. **Tutti i dati** apre il resto: codice doganale, credito documentario, dettagli di consegna per ogni mezzo, e le righe di ordini, fatture o DDT. Un campo vuoto è stampato "N/A". I dati restano con la spedizione.
+2. Per una lista in inglese, francese o spagnolo, premi **Descrizioni** e scrivi il testo da stampare per ogni riga (vedi sotto).
+3. In **Altro** scegli la **Pagina**: orizzontale o verticale. Il **Testo (pt)** parte da 12 in orizzontale e da 15 in verticale; cambialo da 8 a 18 quando una lista deve essere più grande o più piccola.
+4. Lì scegli anche le **Colonne**: **Solite**, oppure una serie tua (vedi sotto).
+5. Premi **Crea**.
 
 Che cosa la lista prende dai colli:
 
@@ -101,7 +133,7 @@ Che cosa la lista prende dai colli:
 
 Le parole del packing list seguono la lingua del programma in italiano, inglese, francese e spagnolo. Con l'arabo il packing list è in inglese.
 
-**Colonne del packing list**: **Scegli colonne…** mostra le colonne della lista.
+**Colonne del packing list**: **Altro → Scegli colonne…** mostra le colonne della lista.
 
 1. Togli il segno alle colonne da non stampare. Le descrizioni restano sempre, e devono restare almeno quattro colonne.
 2. Sposta una colonna con le frecce: la prima riga è la prima colonna a sinistra.
@@ -110,7 +142,7 @@ Le parole del packing list seguono la lingua del programma in italiano, inglese,
 
 Senza la colonna **Tag n.** i tag sono stampati tra parentesi dopo la descrizione. La colonna del valore resta in fondo. Le colonne solite non si possono cambiare: puoi sempre tornare a quelle.
 
-**Descrizioni nella lingua della lista**: il programma non traduce. **Descrizioni…** mostra una volta ogni riga di descrizione della lista di carico, e accanto una casella per il testo da stampare sul packing list in inglese, francese o spagnolo.
+**Descrizioni nella lingua della lista**: il programma non traduce. **Descrizioni** mostra una volta ogni riga di descrizione della lista di carico, e accanto una casella per il testo da stampare sul packing list in inglese, francese o spagnolo.
 
 1. Scrivi il testo accanto alle righe che vuoi, e premi **Salva e chiudi**.
 2. Da allora quella riga è stampata con il tuo testo, in questa spedizione e in tutte le successive. Maiuscole, accenti e spazi non contano; la quantità e i tag non fanno parte della riga.
@@ -121,19 +153,19 @@ Senza la colonna **Tag n.** i tag sono stampati tra parentesi dopo la descrizion
 
 Con il programma in italiano la lista stampa le descrizioni come scritte. I testi restano in un file su questo PC. **Esporta glossario…** ne scrive una copia da portare su un altro PC. **Importa glossario…** prende le righe di una copia: aggiunge ciò che manca e non sostituisce mai un testo scritto qui.
 
-**Colli ritirati in un altro luogo**: quando la lista di carico segna dei colli con il colore di un luogo di ritiro, il packing list li stampa dopo gli altri, sotto un titolo con il nome del luogo ("CARICO PRESSO: …"). Per avere una sola tabella nell'ordine del camion, togli la spunta a **Colli ritirati in un altro luogo sotto un titolo con il nome del luogo** in **Dati del packing list…**.
+**Colli ritirati in un altro luogo**: quando la lista di carico segna dei colli con il colore di un luogo di ritiro, il packing list li stampa dopo gli altri, sotto un titolo con il nome del luogo ("CARICO PRESSO: …"). Per avere una sola tabella nell'ordine del camion, togli la spunta a **Colli ritirati in un altro luogo sotto un titolo con il nome del luogo** in **Tutti i dati**.
 
-**Copia con prezzi**: in **Dati del packing list…** scrivi il **Valore della merce** di un camion accanto ai suoi dettagli di consegna, per esempio 12500,00 o 12.500,00. Il programma scrive allora un secondo packing list per quel camion, "… (con prezzi)". Ha una colonna in più, **Valore**, lasciata vuota accanto a ogni collo, e il valore della lista nella riga "TOTALE PL1:" sotto il totale. La valuta è quella di **La mia azienda**. Un valore che non si riesce a leggere è segnalato, e la copia non viene fatta.
+**Copia con prezzi**: in **Tutti i dati** scrivi il **Valore della merce** di un camion accanto ai suoi dettagli di consegna, per esempio 12500,00 o 12.500,00. Il programma scrive allora un secondo packing list per quel camion, "… (con prezzi)". Ha una colonna in più, **Valore**, lasciata vuota accanto a ogni collo, e il valore della lista nella riga "TOTALE PL1:" sotto il totale. La valuta è quella di **La mia azienda**. Un valore che non si riesce a leggere è segnalato, e la copia non viene fatta.
 
 Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le differenze: **Aggiorna** le prende e lascia i colli dove sono.
 
-**File e cartelle** (pagina iniziale): lista di carico, cartella di uscita, seconda copia dei backup (rete o USB), cartella degli aggiornamenti.
+**File e cartelle** (in **Strumenti**): lista di carico, cartella di uscita, seconda copia dei backup (rete o USB), cartella degli aggiornamenti.
 
-**Salva file** / **Apri da file…**: porta una spedizione su un altro PC. **Crea segnalazione problema** prepara un file zip da allegare a una e-mail; contiene anche la spedizione aperta.
+**Salva file** (tre puntini accanto a una spedizione recente) e **Strumenti → Apri da file…** portano una spedizione su un altro PC. **Strumenti → Crea segnalazione problema** prepara un file zip da allegare a una e-mail; contiene anche la spedizione aperta.
 
 ## 1. Installazione
 
-1. Fai doppio clic su `PackingOptimizer_Setup_v2.4.1.exe`. Non servono i diritti di amministratore.
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.5.0.exe`. Non servono i diritti di amministratore.
 2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
 3. Segui le domande e apri il programma dal menu Start.
 
@@ -216,7 +248,7 @@ All'inizio non c'è nessuna password. Per metterne una:
 1. Apri **Impostazioni**, riquadro **Password delle impostazioni**.
 2. Scrivi la password due volte (almeno 4 caratteri) e premi **Imposta password**.
 
-Da quel momento il programma la chiede ogni volta che apri **Impostazioni**, oppure **File e cartelle** nella schermata iniziale. Nello stesso riquadro la cambi o la togli.
+Da quel momento il programma la chiede ogni volta che apri **Impostazioni**, oppure **File e cartelle** in **Strumenti**. Nello stesso riquadro la cambi o la togli.
 
 La password evita modifiche per sbaglio; non è una protezione contro chi sa aprire i file del programma.
 
@@ -224,9 +256,9 @@ La password evita modifiche per sbaglio; non è una protezione contro chi sa apr
 
 ### Temi e colori
 
-Scegli il tema dall'elenco in alto a destra: **Chiaro**, **Scuro**, **Oceano**, **Foresta**, **Sabbia**, **Grafite** o **Alto contrasto**. I colori cambiano subito e la scelta resta salvata.
+Scegli il tema in **Strumenti** (nel programma completo, dall'elenco in alto a destra): **Chiaro**, **Scuro**, **Oceano**, **Foresta**, **Sabbia**, **Grafite** o **Alto contrasto**. I colori cambiano subito e la scelta resta salvata.
 
-Per avere colori tuoi, premi **Temi e componenti** nella pagina iniziale:
+Per avere colori tuoi, premi **Strumenti → Temi e componenti**:
 
 1. Scegli il tema da cui partire.
 2. Sotto **I miei colori** scegli sfondo, riquadri, testo, fascia a sinistra e pulsanti principali: clicca un campione o scrivi le sei cifre di un colore, per esempio 1F5FA8. Il programma li mostra mentre scegli.
@@ -248,7 +280,7 @@ Un componente aggiuntivo è un file, `.poaddon`, che aggiunge cose al programma:
 
 All'avvio il programma guarda se c'è una versione nuova e lo dice; non installa niente da solo. Si può togliere la spunta nelle **Impostazioni**.
 
-1. In **Impostazioni**, riquadro **Aggiornamenti**, premi **Cerca aggiornamenti**. Se c'è una versione nuova, il programma chiede conferma.
+1. Premi **Strumenti → Cerca aggiornamenti** (nel programma completo: **Impostazioni**, riquadro **Aggiornamenti**). Se c'è una versione nuova, il programma chiede conferma.
 2. Confermando, fa una copia di sicurezza, scarica l'installazione, ne controlla la firma, si chiude, si aggiorna e si riapre.
 3. Se ci sono solo oggetti nuovi per la libreria, li mostra da controllare: non serve reinstallare.
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.5.0
+
+- **A new simple mode.** The start page asks what you want to load. Then there are always the same four steps, for a crate and for a vehicle: **What? – In what? – Check – Finish**. Each step has one main button. What is needed less often is behind **More**, **Details** and **Tools**.
+- **The vehicle by picture**: van, small truck, large truck or container, then the size. The program says at once if the floor is too short.
+- **Packages in one list**: contents, size and weight on one line. A field that is still needed is coloured.
+- **Packages snap and stop.** While you drag, a package goes flush with walls and neighbours and stops against the side of another one. Keep pushing and it climbs on top, if the one below may carry it and there is enough height; otherwise the program says why. Hold **Ctrl** to place it freely.
+- **Dragging in 3D** works the same way as in the drawings from above and from the side.
+- **Create** makes the loading plan, the packing list and the Excel list together: tick what you need.
+- The full program, **Advanced**, is as before.
+
 ## 2.4.1
 
 - Themes. The list at the top right now has **Light**, **Dark**, **Ocean**, **Forest**, **Sand**, **Graphite** and **High contrast**. In **Themes and add-ons** you make a theme with your own colours. A text that could not be read is made lighter or darker by itself.
