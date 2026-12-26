@@ -1,6 +1,6 @@
 # Packing Optimizer — Manuale utente
 
-Versione 2.5.0
+Versione 2.5.1
 
 Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
 Misure sempre in **millimetri**, pesi in **chilogrammi**. La lingua si sceglie in **Strumenti** (nel programma completo, in alto): italiano, inglese, francese, spagnolo o arabo. L'arabo si legge da destra; i disegni restano come sono. I nomi scritti da te non vengono tradotti.
@@ -86,7 +86,9 @@ I prezzi restano nel programma: non compaiono nei PDF e nei file Excel.
 
 Una spedizione nuova si salva dopo la prima modifica: se la apri per sbaglio e la lasci com'è, non resta nell'elenco.
 
-**1 Che cosa?** Una riga per ogni collo. **Aggiungi un collo** aggiunge una riga. Un campo che serve ancora è colorato, e la riga sotto il titolo dice che cosa manca. I tre puntini accanto a una riga aprono il resto: tutte le righe del contenuto, numero, tipo, tara, peso netto, **Regge altri colli**, e copia o togli.
+**1 Che cosa?** Una riga per ogni collo. **Aggiungi un collo** aggiunge una riga. Un campo che serve ancora è colorato, e la riga sotto il titolo dice che cosa manca. I tre puntini accanto a una riga aprono il resto: tutto il contenuto, numero, tipo, tara, peso netto, **Regge altri colli**, e copia o togli.
+
+In **Altri dati** il contenuto è una tabella con le stesse colonne del packing list: **Q.tà**, **Descrizione**, **Tag**. C'è sempre una riga vuota in fondo per la voce successiva; **Invio** passa alla riga dopo. Separa più tag con una virgola. Puoi incollare un elenco intero, anche da Excel: ogni riga diventa una voce. Una riga scritta per esteso, come "5 valvole (V-101, V-102)" o "- 2 staffe", va da sola nelle sue colonne.
 
 **2 In che cosa?** Scegli la figura, poi la misura. Le cifre sono usuali o pubblicate: **vanno confermate con il trasportatore o sul mezzo**. Se il pianale non basta il programma lo dice.
 
@@ -127,7 +129,7 @@ Che cosa la lista prende dai colli:
 
 - Numero, tipo, misure in centimetri e pesi. Un collo senza numero diventa "U1", "U2"…; senza tipo è "Sfuso" e la sua prima riga è la sua descrizione.
 - Le righe di un collo sono numerate 21.1, 21.2…; una riga scritta in Excel una colonna più a destra sta dentro la riga sopra (21.1.1).
-- I tag tra parentesi in fondo a una riga, come "(HV-201, HV-202)", vanno nella colonna **Tag n.**
+- I tag scritti nella colonna **Tag** del collo vanno nella colonna **Tag n.** così come sono. Vale anche per i tag tra parentesi in fondo a una riga della lista Excel, come "(HV-201, HV-202)".
 - Un peso netto o lordo o una misura mancante è stampato "n/d", con una nota sotto la tabella. I totali sommano ciò che c'è; una tara mancante vale 0.
 - Con il codice doganale si stampa la tabella di ordini e fatture; senza, o con **Spedizione nazionale**, la tabella dei DDT.
 
@@ -165,7 +167,7 @@ Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le diffe
 
 ## 1. Installazione
 
-1. Fai doppio clic su `PackingOptimizer_Setup_v2.5.0.exe`. Non servono i diritti di amministratore.
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.5.1.exe`. Non servono i diritti di amministratore.
 2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
 3. Segui le domande e apri il programma dal menu Start.
 

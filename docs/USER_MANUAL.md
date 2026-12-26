@@ -1,6 +1,6 @@
 # Packing Optimizer — User manual
 
-Version 2.5.0
+Version 2.5.1
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
 Sizes are always in **millimetres**, weights in **kilograms**. The language is chosen in **Tools** (in the full program, at the top): Italian, English, French, Spanish or Arabic. Arabic is read from the right; the drawings stay as they are. Names you typed yourself are not translated.
@@ -86,7 +86,9 @@ Prices stay in the program: they do not appear in PDF and Excel files.
 
 A new shipment is saved after the first change: one opened by mistake and left as it was does not stay in the list.
 
-**1 What?** One line for each package. **Add a package** adds a line. A field that is still needed is coloured, and the line under the title says what is missing. The three dots beside a line open the rest: all the lines of the contents, number, kind, tare, net weight, **Can carry others**, and copy or remove.
+**1 What?** One line for each package. **Add a package** adds a line. A field that is still needed is coloured, and the line under the title says what is missing. The three dots beside a line open the rest: all the contents, number, kind, tare, net weight, **Can carry others**, and copy or remove.
+
+There the contents are a table with the same columns as the packing list: **Qty**, **Description**, **Tags**. There is always an empty line at the end for the next entry; **Enter** goes to the next line. Separate several tags with a comma. You can paste a whole list, from Excel too: each line becomes an entry. A line written in full, such as "5 valves (V-101, V-102)" or "- 2 brackets", goes to its columns by itself.
 
 **2 In what?** Pick the picture, then the size. The figures are usual or published ones: **confirm them with the carrier or on the vehicle**. If the floor is too short the program says so.
 
@@ -127,7 +129,7 @@ What the list takes from the packages:
 
 - Number, kind, sizes in centimetres and weights. A package without a number becomes "U1", "U2"…; without a kind it is "Unpacked" and its first line is its description.
 - The lines of a package are numbered 21.1, 21.2…; a line typed one column to the right in Excel is inside the line above it (21.1.1).
-- Tags in brackets at the end of a line, such as "(HV-201, HV-202)", go in the column **Tag no.**
+- Tags typed in the column **Tags** of the package go in the column **Tag no.** as they are. So do tags in brackets at the end of a line of the Excel list, such as "(HV-201, HV-202)".
 - A missing net or gross weight or size prints "n/d", with a note under the table. The totals add up what is there; a missing tare counts as 0.
 - With a customs code the table of orders and invoices is printed; without it, or with **Domestic shipment**, the table of delivery notes.
 
@@ -165,7 +167,7 @@ If the sheet changes in Excel after loading, a notice shows the differences: the
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.5.0.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.5.1.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 

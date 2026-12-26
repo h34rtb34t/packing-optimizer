@@ -165,7 +165,7 @@ The list takes number, kind, sizes, weights and contents from the packages:
 <img src="images/packing-list.png" alt="Two pages of a packing list: letterhead, consignee and shipper, table of orders, table of packages with sizes and weights, totals" width="100%">
 
 - The lines of a package are numbered 2.1, 2.2… A line typed one column to the right in Excel is inside the line above it (2.1.1).
-- Tags in brackets at the end of a line, such as "(HV-201, HV-202)", go in the column **Tag no.**
+- Tags typed in the column **Tags** of a package go in the column **Tag no.** So do tags in brackets at the end of a line of the Excel list, such as "(HV-201, HV-202)".
 - A missing weight or size prints "n/d", with a note under the table.
 - The packing list is in English, Italian, French or Spanish, as the program is. With Arabic it is in English.
 - The typed descriptions are your **glossary**. It is kept on your PC, for English, French and Spanish lists. **Export glossary…** and **Import glossary…** carry it to another PC; an import never replaces a text typed there. See [Your glossary](#your-glossary).
@@ -182,6 +182,10 @@ The list takes number, kind, sizes, weights and contents from the packages:
 1. Press **New shipment**, then **Onto a vehicle**. Type the packages, one on each line: contents, sizes and weight. A field that is still needed is coloured.
 
 <img src="images/van-packages.png" alt="List of four packages with contents, length, width, height and gross weight" width="100%">
+
+   The three dots beside a package open **More data**. Its contents are a table with the columns of the packing list: quantity, description and tags. You can paste a whole list, from Excel too.
+
+<img src="images/package-contents.png" alt="Panel of one package: a table with quantity, description and tags, four entries and an empty line, below it number, type, tare and net weight" width="100%">
 
 2. In **In what?** click the picture of the vehicle, then its size. The program says at once if the floor is too short for the load.
 

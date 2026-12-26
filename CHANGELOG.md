@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.5.1
+
+- **The contents of a package are a table**: quantity, description and tags, the same columns as on the packing list. Before, tags had to be written in brackets and nothing on the screen said so.
+- A tag of any form is accepted in its column, for example V-1.
+- Paste a whole list, from Excel too: each line becomes an entry. A dash in front of a line no longer hides its quantity.
+
 ## 2.5.0
 
 - **A new simple mode.** The start page asks what you want to load. Then there are always the same four steps, for a crate and for a vehicle: **What? – In what? – Check – Finish**. Each step has one main button. What is needed less often is behind **More**, **Details** and **Tools**.
