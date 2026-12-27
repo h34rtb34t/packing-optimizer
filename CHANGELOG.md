@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.6.0
+
+- **Labels.** A fourth choice in the last step of a vehicle: one A4 sheet per package with a large number, consignee, contents, weights, sizes and a code to scan with a phone. Two copies per package and hidden contents if you wish.
+- **Show the loading.** In 3D the packages come in one at a time, in the order of the loading plan. For crates too.
+- **Tablet view**, to turn on in **Settings**: a file for the browser of a tablet that shows one package at a time with its place, to tick when it is loaded.
+- **Vehicles by colour.** With more than one vehicle, a coloured button for each one stands above the packages: press it to group the list, drag it to change the order, or select, hide or delete the vehicle. Change the colour of a package to move it to another vehicle. In the last step, tick the vehicles you want documents for.
+- After an update from the Excel sheet, delivery details and value of the goods stay as typed.
+- **German** on screen, in PDF and in Excel.
+
 ## 2.5.1
 
 - **The contents of a package are a table**: quantity, description and tags, the same columns as on the packing list. Before, tags had to be written in brackets and nothing on the screen said so.

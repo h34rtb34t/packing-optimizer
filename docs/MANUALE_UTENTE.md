@@ -1,9 +1,9 @@
 # Packing Optimizer — Manuale utente
 
-Versione 2.5.1
+Versione 2.6.0
 
 Il programma aiuta a disporre i pezzi dentro le casse di legno. Lavora su questo computer: i dati non vengono inviati a nessuno. Internet serve solo per cercare gli aggiornamenti.
-Misure sempre in **millimetri**, pesi in **chilogrammi**. La lingua si sceglie in **Strumenti** (nel programma completo, in alto): italiano, inglese, francese, spagnolo o arabo. L'arabo si legge da destra; i disegni restano come sono. I nomi scritti da te non vengono tradotti.
+Misure sempre in **millimetri**, pesi in **chilogrammi**. La lingua si sceglie in **Strumenti** (nel programma completo, in alto): italiano, inglese, francese, spagnolo, tedesco o arabo. L'arabo si legge da destra; i disegni restano come sono. I nomi scritti da te non vengono tradotti.
 
 ## Modo semplice (magazzino)
 
@@ -88,6 +88,15 @@ Una spedizione nuova si salva dopo la prima modifica: se la apri per sbaglio e l
 
 **1 Che cosa?** Una riga per ogni collo. **Aggiungi un collo** aggiunge una riga. Un campo che serve ancora è colorato, e la riga sotto il titolo dice che cosa manca. I tre puntini accanto a una riga aprono il resto: tutto il contenuto, numero, tipo, tara, peso netto, **Regge altri colli**, e copia o togli.
 
+**Più mezzi nella stessa spedizione.** Sopra l'elenco c'è un pulsante per ogni mezzo, nel colore della lista Excel; il quadratino accanto a ogni collo ha lo stesso colore.
+
+- **Premi** un pulsante: i colli sono raggruppati mezzo per mezzo. **Ordine dell'elenco** torna all'ordine di prima.
+- **Trascina** un pulsante per cambiare l'ordine. Il primo è PACKING LIST 1, il secondo PACKING LIST 2. Un mezzo senza colli non conta.
+- **Tre puntini** sul pulsante: **Seleziona** mostra solo i colli di quel mezzo, **Nascondi** li toglie dallo schermo senza cancellare niente (il pulsante resta grigio: premilo per rivederli), **Elimina** cancella subito il mezzo con tutti i suoi colli. **Annulla** lo riporta com'era, finché la spedizione resta aperta.
+- **Tre puntini** su un collo: scegli un colore e il collo passa a quel mezzo.
+
+Ordine e mezzi nascosti sono salvati con la spedizione. Se il foglio Excel viene cambiato dopo e premi **Aggiorna**, i mezzi e i colli eliminati qui ma ancora nel foglio tornano.
+
 In **Altri dati** il contenuto è una tabella con le stesse colonne del packing list: **Q.tà**, **Descrizione**, **Tag**. C'è sempre una riga vuota in fondo per la voce successiva; **Invio** passa alla riga dopo. Separa più tag con una virgola. Puoi incollare un elenco intero, anche da Excel: ogni riga diventa una voce. Una riga scritta per esteso, come "5 valvole (V-101, V-102)" o "- 2 staffe", va da sola nelle sue colonne.
 
 **2 In che cosa?** Scegli la figura, poi la misura. Le cifre sono usuali o pubblicate: **vanno confermate con il trasportatore o sul mezzo**. Se il pianale non basta il programma lo dice.
@@ -107,6 +116,8 @@ Le misure segnate **(tipica)** o **(tipico)** sono allestimenti comuni dei camio
 - **Regge altri colli**: solo così un altro collo può andare sopra. All'inizio nessun collo ne regge altri.
 - **Sposta su…**: mette il collo su un altro mezzo.
 
+**Mostra il carico**: nella vista **3D**, il pulsante in basso fa vedere il carico un collo alla volta, nell'ordine del piano di carico. Il collo che entra è arancione. Con la barra vai indietro, in pausa, avanti e più veloce; la **✕** la chiude. Intanto puoi girare la vista, ma non spostare i colli. Nelle casse funziona allo stesso modo, con i pezzi che scendono dall'alto.
+
 La riga arancione riguarda porte, passaruota, equilibrio, portata mancante e pesi mancanti. Se mancano pesi, peso totale ed equilibrio non sono sicuri.
 
 **4 Fine.** Spunta quello che ti serve e premi **Crea**:
@@ -114,13 +125,27 @@ La riga arancione riguarda porte, passaruota, equilibrio, portata mancante e pes
 - **Piano di carico**: un PDF per mezzo.
 - **Packing list**: una per ogni mezzo, in PDF ed Excel (vedi sotto).
 - **Lista Excel**: una lista di carico nuova con le stesse colonne, colori e formule. Non sovrascrive mai un file. I titoli delle colonne sono nella lingua del programma; si caricano liste con titoli in una qualsiasi di queste lingue.
+- **Etichetta**: un PDF per mezzo con un foglio A4 orizzontale per ogni collo: numero grande, destinatario, contenuto, pesi e misure. **Due copie per collo** ne stampa due e resta scelto per la volta dopo. **Nascondi il contenuto** toglie il contenuto dal foglio e dal codice; parte sempre spento.
+- **Vista per tablet**: c'è solo se la accendi nelle **Impostazioni** (vedi sotto).
+
+Con più mezzi, sotto **Per quali mezzi?** ogni mezzo ha la sua spunta: i documenti sono creati solo per quelli spuntati. Un mezzo nascosto nel passo 1 parte senza spunta; puoi metterla a mano. I numeri delle packing list non cambiano se ne lasci fuori uno.
 
 I file si aprono da soli, e **Apri cartella** mostra dove sono.
+
+**Etichette**:
+
+- Il numero è quello del collo, come nella lista Excel. Un collo senza numero diventa "U1", "U2"… come sul packing list, e il programma lo dice prima di creare: quel numero cambia se cambi l'elenco. Per un numero fisso scrivilo nel passo 1.
+- Se manca un peso o una misura c'è una riga da riempire a penna.
+- Se il contenuto è lungo il testo diventa più piccolo; quello che non ci sta è contato, con "vedi packing list".
+- Il codice quadrato si legge con la fotocamera di un telefono, senza internet: contiene lo stesso testo dell'etichetta.
+- Le parole seguono la lingua del packing list.
+
+**Vista per tablet**: nel programma completo apri **Impostazioni**, spunta **Mostra 'Vista per tablet' nell'ultimo passo di un mezzo** e premi **Salva Impostazioni**. **Crea** scrive allora un file `.html` per mezzo, da copiare sul tablet e aprire nel browser, senza internet. Mostra un collo alla volta nell'ordine di carico, con il suo posto nel disegno. Premi **Caricato** e passa al successivo. Le spunte restano su quel tablet e non tornano al programma. Alcuni tablet non aprono questi file o non ricordano le spunte: provalo prima di usarlo.
 
 **Packing list**: con **Packing list** spuntato, **Crea** scrive un packing list per ogni mezzo che porta colli: "PACKING LIST 1" per il primo, "2" per il secondo, e così via. Ognuno è un PDF e un file Excel con lo stesso contenuto.
 
 1. Sotto **Per la packing list** scrivi ciò che aggiunge l'ufficio: destinatario, destinazione finale, trasportatore, paese di origine, resa (Incoterms), numero fattura. **Tutti i dati** apre il resto: codice doganale, credito documentario, dettagli di consegna per ogni mezzo, e le righe di ordini, fatture o DDT. Un campo vuoto è stampato "N/A". I dati restano con la spedizione.
-2. Per una lista in inglese, francese o spagnolo, premi **Descrizioni** e scrivi il testo da stampare per ogni riga (vedi sotto).
+2. Per una lista in inglese, francese, spagnolo o tedesco, premi **Descrizioni** e scrivi il testo da stampare per ogni riga (vedi sotto).
 3. In **Altro** scegli la **Pagina**: orizzontale o verticale. Il **Testo (pt)** parte da 12 in orizzontale e da 15 in verticale; cambialo da 8 a 18 quando una lista deve essere più grande o più piccola.
 4. Lì scegli anche le **Colonne**: **Solite**, oppure una serie tua (vedi sotto).
 5. Premi **Crea**.
@@ -133,7 +158,7 @@ Che cosa la lista prende dai colli:
 - Un peso netto o lordo o una misura mancante è stampato "n/d", con una nota sotto la tabella. I totali sommano ciò che c'è; una tara mancante vale 0.
 - Con il codice doganale si stampa la tabella di ordini e fatture; senza, o con **Spedizione nazionale**, la tabella dei DDT.
 
-Le parole del packing list seguono la lingua del programma in italiano, inglese, francese e spagnolo. Con l'arabo il packing list è in inglese.
+Le parole del packing list seguono la lingua del programma in italiano, inglese, francese, spagnolo e tedesco. Con l'arabo il packing list è in inglese.
 
 **Colonne del packing list**: **Altro → Scegli colonne…** mostra le colonne della lista.
 
@@ -144,7 +169,7 @@ Le parole del packing list seguono la lingua del programma in italiano, inglese,
 
 Senza la colonna **Tag n.** i tag sono stampati tra parentesi dopo la descrizione. La colonna del valore resta in fondo. Le colonne solite non si possono cambiare: puoi sempre tornare a quelle.
 
-**Descrizioni nella lingua della lista**: il programma non traduce. **Descrizioni** mostra una volta ogni riga di descrizione della lista di carico, e accanto una casella per il testo da stampare sul packing list in inglese, francese o spagnolo.
+**Descrizioni nella lingua della lista**: il programma non traduce. **Descrizioni** mostra una volta ogni riga di descrizione della lista di carico, e accanto una casella per il testo da stampare sul packing list in inglese, francese, spagnolo o tedesco.
 
 1. Scrivi il testo accanto alle righe che vuoi, e premi **Salva e chiudi**.
 2. Da allora quella riga è stampata con il tuo testo, in questa spedizione e in tutte le successive. Maiuscole, accenti e spazi non contano; la quantità e i tag non fanno parte della riga.
@@ -167,7 +192,7 @@ Se il foglio cambia in Excel dopo il caricamento, compare un avviso con le diffe
 
 ## 1. Installazione
 
-1. Fai doppio clic su `PackingOptimizer_Setup_v2.5.1.exe`. Non servono i diritti di amministratore.
+1. Fai doppio clic su `PackingOptimizer_Setup_v2.6.0.exe`. Non servono i diritti di amministratore.
 2. Se Windows avvisa che l'editore è sconosciuto, scegli **Ulteriori informazioni → Esegui comunque**.
 3. Segui le domande e apri il programma dal menu Start.
 

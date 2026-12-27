@@ -1,9 +1,9 @@
 # Packing Optimizer — User manual
 
-Version 2.5.1
+Version 2.6.0
 
 The program helps you arrange pieces inside wooden crates, on pallets and on trucks. It works on this computer: your data are not sent to anyone. The internet is used only to look for updates.
-Sizes are always in **millimetres**, weights in **kilograms**. The language is chosen in **Tools** (in the full program, at the top): Italian, English, French, Spanish or Arabic. Arabic is read from the right; the drawings stay as they are. Names you typed yourself are not translated.
+Sizes are always in **millimetres**, weights in **kilograms**. The language is chosen in **Tools** (in the full program, at the top): Italian, English, French, Spanish, German or Arabic. Arabic is read from the right; the drawings stay as they are. Names you typed yourself are not translated.
 
 ## Simple mode (warehouse)
 
@@ -88,6 +88,15 @@ A new shipment is saved after the first change: one opened by mistake and left a
 
 **1 What?** One line for each package. **Add a package** adds a line. A field that is still needed is coloured, and the line under the title says what is missing. The three dots beside a line open the rest: all the contents, number, kind, tare, net weight, **Can carry others**, and copy or remove.
 
+**More than one vehicle in a shipment.** Above the list there is a button for each vehicle, in the colour of the Excel list; the small square beside each package has the same colour.
+
+- **Press** a button: the packages are grouped vehicle by vehicle. **Order of the list** goes back to the order before.
+- **Drag** a button to change the order. The first is PACKING LIST 1, the second PACKING LIST 2. A vehicle without packages does not count.
+- **Three dots** on the button: **Select** shows the packages of that vehicle only, **Hide** takes them off the screen without deleting anything (the button stays grey: press it to see them again), **Delete** deletes the vehicle with all its packages at once. **Undo** brings it back as it was, for as long as the shipment stays open.
+- **Three dots** on a package: pick a colour and the package goes to that vehicle.
+
+The order and the hidden vehicles are saved with the shipment. If the Excel sheet is changed later and you press **Update**, vehicles and packages deleted here but still in the sheet come back.
+
 There the contents are a table with the same columns as the packing list: **Qty**, **Description**, **Tags**. There is always an empty line at the end for the next entry; **Enter** goes to the next line. Separate several tags with a comma. You can paste a whole list, from Excel too: each line becomes an entry. A line written in full, such as "5 valves (V-101, V-102)" or "- 2 brackets", goes to its columns by itself.
 
 **2 In what?** Pick the picture, then the size. The figures are usual or published ones: **confirm them with the carrier or on the vehicle**. If the floor is too short the program says so.
@@ -107,6 +116,8 @@ Sizes marked **(typical)** are common bodies of small trucks. Their door is not 
 - **Can carry others**: only then may another package go on top. At first no package carries others.
 - **Move to…**: puts the package on another vehicle.
 
+**Show the loading**: in the **3D** view, the button at the bottom shows the load one package at a time, in the order of the loading plan. The package that comes in is orange. With the bar you go back, pause, go forward and go faster; **✕** closes it. Meanwhile you can turn the view, but not move the packages. It works the same way for crates, with the pieces coming down from above.
+
 The orange line is about doors, wheel arches, balance, a missing load limit and missing weights. If weights are missing, total weight and balance are not certain.
 
 **4 Finish.** Tick what you need and press **Create**:
@@ -114,13 +125,27 @@ The orange line is about doors, wheel arches, balance, a missing load limit and 
 - **Loading plan**: one PDF per vehicle.
 - **Packing list**: one for each vehicle, as PDF and Excel (see below).
 - **Excel list**: a new load list with the same columns, colours and formulas. It never overwrites a file. The headings are in the language of the program; lists with headings in any of these languages can be loaded.
+- **Label**: one PDF per vehicle with a sheet A4 landscape for each package: large number, consignee, contents, weights and sizes. **Two copies per package** prints two and stays chosen for the next time. **Hide the contents** leaves the contents out of the sheet and out of the code; it is always off at first.
+- **Tablet view**: it is there only when you turn it on in **Settings** (see below).
+
+With more than one vehicle, under **For which vehicles?** each one has its own tick: documents are made only for those ticked. A vehicle hidden in step 1 starts without a tick; you can put it by hand. The numbers of the packing lists do not change if you leave one out.
 
 The files open by themselves, and **Open folder** shows where they are.
+
+**Labels**:
+
+- The number is that of the package, as in the Excel list. A package without a number becomes "U1", "U2"… as on the packing list, and the program says so before it creates the file: that number changes when you change the list. For a fixed number, type it in step 1.
+- A missing weight or size leaves a line to fill in with a pen.
+- When there are many contents the text gets smaller; what does not fit is counted, with "see packing list".
+- The square code is read with the camera of a phone, without internet: it holds the same text as the label.
+- The words follow the language of the packing list.
+
+**Tablet view**: in the full program open **Settings**, tick **Show 'Tablet view' in the last step of a vehicle** and press **Save Settings**. **Create** then writes one `.html` file per vehicle, to copy to the tablet and open in its browser, without internet. It shows one package at a time in loading order, with its place in the drawing. Press **Loaded** to go to the next one. The ticks stay on that tablet and do not come back to the program. Some tablets do not open these files or do not remember the ticks: try it before you rely on it.
 
 **Packing lists**: with **Packing list** ticked, **Create** writes one packing list for each vehicle that carries packages: "PACKING LIST 1" for the first one, "2" for the second, and so on. Each one is a PDF and an Excel file with the same content.
 
 1. Under **For the packing list** type what the office adds: consignee, final destination, carrier, country of origin, Incoterms, invoice number. **All data** opens the rest: customs code, documentary credit, delivery details for each vehicle, and the rows of orders, invoices or delivery notes. An empty field prints "N/A". The data stay with the shipment.
-2. For a list in English, French or Spanish, press **Descriptions** and type the text to print for each line (see below).
+2. For a list in English, French, Spanish or German, press **Descriptions** and type the text to print for each line (see below).
 3. Under **More** choose the **Page**: landscape or portrait. The **Text (pt)** starts at 12 in landscape and 15 in portrait; change it from 8 to 18 when a list must be larger or smaller.
 4. There you also choose the **Columns**: **Usual**, or a set of your own (see below).
 5. Press **Create**.
@@ -133,7 +158,7 @@ What the list takes from the packages:
 - A missing net or gross weight or size prints "n/d", with a note under the table. The totals add up what is there; a missing tare counts as 0.
 - With a customs code the table of orders and invoices is printed; without it, or with **Domestic shipment**, the table of delivery notes.
 
-The words of the packing list follow the language of the program in English, Italian, French and Spanish. With Arabic the packing list is in English.
+The words of the packing list follow the language of the program in English, Italian, French, Spanish and German. With Arabic the packing list is in English.
 
 **Columns of the packing list**: **More → Choose columns…** shows the columns of the list.
 
@@ -144,7 +169,7 @@ The words of the packing list follow the language of the program in English, Ita
 
 Without the column **Tag no.** the tags are printed in brackets after the description. The column with the value stays last. The usual columns cannot be changed, so you can always go back to them.
 
-**Descriptions in the language of the list**: the program does not translate. **Descriptions** shows each description line of the load list once, and beside it a box for the text to print on the packing list in English, French or Spanish.
+**Descriptions in the language of the list**: the program does not translate. **Descriptions** shows each description line of the load list once, and beside it a box for the text to print on the packing list in English, French, Spanish or German.
 
 1. Type the text beside the lines you want, and press **Save and close**.
 2. From then on such a line prints with your text, in this shipment and in every later one. Capitals, accents and spacing do not matter; the quantity and the tags are not part of the line.
@@ -167,7 +192,7 @@ If the sheet changes in Excel after loading, a notice shows the differences: the
 
 ## 1. Installation
 
-1. Double-click `PackingOptimizer_Setup_v2.5.1.exe`. No administrator rights are needed.
+1. Double-click `PackingOptimizer_Setup_v2.6.0.exe`. No administrator rights are needed.
 2. If Windows warns that the publisher is unknown, choose **More info → Run anyway**.
 3. Follow the questions and open the program from the Start menu.
 

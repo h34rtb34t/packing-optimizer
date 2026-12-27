@@ -33,13 +33,16 @@
 | **Checks while you work** | Overlaps, support, weight, doors and balance are checked every time you move a piece. |
 | **Excel in, Excel out** | Reads a load list from Excel and writes a new one with the same columns and colours. |
 | **Packing lists** | One packing list for each truck, as PDF and as Excel, with consignee, customs code, Incoterms, orders and invoices. Your own descriptions in the language of the list, and a copy with prices. |
+| **Labels** | An A4 label for each package: large number, consignee, contents, weights and a code to scan with a phone. |
+| **Vehicles by colour** | A coloured button for each vehicle: group the packages, drag to set the order, select, hide or delete. Documents only for the vehicles you tick. |
+| **See the loading** | The load is put in place in 3D, one package at a time, in the order of the plan. |
 | **Printed loading plans** | PDF with views from above and from the side, the loading order and the position of every piece. |
-| **Five languages** | English, French, Spanish, Italian and Arabic, on screen, in PDF and in Excel. The manual is in English and Italian. |
+| **Six languages** | English, French, Spanish, German, Italian and Arabic, on screen, in PDF and in Excel. The manual is in English and Italian. |
 | **Your company** | Your logo, texts and colour on screen, in PDF and in Excel. Seven themes, or your own colours. |
 | **Library included** | 40 crates and pallets, and more than 1,500 parts: pumps, burners, fans, motors, valves and others. |
 | **Vendor catalogues** | Adds new parts from Excel or CSV price lists, tables in PDF catalogues and folders of STEP models. |
 
-### In five languages
+### In six languages
 
 Choose the language in **Tools**. Arabic is read from the right; the drawings stay as they are.
 
@@ -111,11 +114,25 @@ Press **From Excel list**, choose the file and the sheet. You see at once how ma
 
 <img src="images/excel-import.png" alt="The sheet read by the program: one truck and one container" width="100%">
 
+Press **Load this sheet**. A coloured button for each vehicle now stands above the packages:
+
+- **Press** it to bring the packages together vehicle by vehicle. **Drag** it to put the vehicles in the order you want.
+- The three dots on it open **Select**, to see only that vehicle, **Hide** and **Delete**. A deleted vehicle comes back with **Undo**.
+- The colours are the ones of your list. To move a package to another vehicle, choose the vehicle in its row, or its colour under the three dots.
+
+<img src="images/vehicles.png" alt="List of packages with a coloured button for the container and one for the truck above it, grouped by vehicle" width="100%">
+
 ### 3. Check every vehicle
 
 Cab on the left, doors on the right. In this example the truck carries 8,980 kg of the 24,000 allowed. The buttons below the drawing change from one vehicle to the other.
 
 <img src="images/truck-check.png" alt="Truck seen from above and from the side with nine packages" width="100%">
+
+#### See how it is loaded
+
+In **3D**, press **Show the loading**. The packages come in from the doors one at a time, in the order of the printed plan. Pause, go back, go forward or faster with the bar at the bottom.
+
+<img src="images/loading-show.png" alt="Truck in 3D while it is loaded: package 8 comes in from the doors, a bar below shows 7 of 9" width="100%">
 
 #### Move the load by hand
 
@@ -132,9 +149,15 @@ In 3D, drag an empty place to turn the view and use the wheel to zoom.
 
 ### 4. Finish
 
-Tick what you need and press **Create**: a loading plan for each vehicle, the packing lists, and the Excel list with the changes you made.
+Tick what you need and press **Create**: a loading plan for each vehicle, the packing lists, and the Excel list with the changes you made. With more than one vehicle, tick those you want documents for.
 
-<img src="images/truck-finish.png" alt="Last step with the choices Loading plan, Packing list and Excel list, two vehicles and the message PDFs saved" width="100%">
+Tick **Label** for one A4 sheet per package, to stick on it. A missing weight leaves a line for the pen. **Two copies per package** and **Hide the contents** are beside it.
+
+<img src="images/truck-finish.png" alt="Last step with the choices Loading plan, Packing list, Excel list and Label, the two vehicles to tick and the message with the files saved" width="100%">
+
+One label, printed on A4:
+
+<p align="center"><img src="images/label.png" alt="Label of a package: logo, shipment, large number, consignee, contents, weights, size and a code to scan" width="70%"></p>
 
 The loading plan shows the packages in the order in which they are loaded:
 
@@ -167,8 +190,8 @@ The list takes number, kind, sizes, weights and contents from the packages:
 - The lines of a package are numbered 2.1, 2.2… A line typed one column to the right in Excel is inside the line above it (2.1.1).
 - Tags typed in the column **Tags** of a package go in the column **Tag no.** So do tags in brackets at the end of a line of the Excel list, such as "(HV-201, HV-202)".
 - A missing weight or size prints "n/d", with a note under the table.
-- The packing list is in English, Italian, French or Spanish, as the program is. With Arabic it is in English.
-- The typed descriptions are your **glossary**. It is kept on your PC, for English, French and Spanish lists. **Export glossary…** and **Import glossary…** carry it to another PC; an import never replaces a text typed there. See [Your glossary](#your-glossary).
+- The packing list is in English, Italian, French, Spanish or German, as the program is. With Arabic it is in English.
+- The typed descriptions are your **glossary**. It is kept on your PC, for English, French, Spanish and German lists. **Export glossary…** and **Import glossary…** carry it to another PC; an import never replaces a text typed there. See [Your glossary](#your-glossary).
 - Packages that the load list marks as collected from another place are printed under a title with the name of the place.
 
 **Copy with prices**: for a truck with a value of the goods, the program also writes "… (with prices)". It has one more column for the values and the value of the list under the total.
@@ -278,6 +301,7 @@ Every name and figure in these files is invented.
 | [sample-truck-loading-plan.pdf](examples/sample-truck-loading-plan.pdf) | See what the program prints for a truck. |
 | [sample-packing-list.pdf](examples/sample-packing-list.pdf) | See the packing list of the first truck of the sample load list. |
 | [sample-packing-list.xlsx](examples/sample-packing-list.xlsx) | The same packing list in Excel. |
+| [sample-labels.pdf](examples/sample-labels.pdf) | See the labels of the same truck, one page for each package. |
 
 To save a file, open it here and press **Download raw file**.
 

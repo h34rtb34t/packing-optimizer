@@ -13,6 +13,7 @@ Serilog and sinks                 4.4.2      Apache-2.0
 HelixToolkit.Wpf.SharpDX          3.1.2      MIT
 SharpDX                           (bundled)  MIT
 PDFsharp                          6.2.4      MIT
+QRCoder                           1.10.0     MIT
 PdfPig                            0.1.16     Apache-2.0
 AssimpNetter                      6.0.6      MIT
 Assimp                            (bundled)  BSD-3-Clause
